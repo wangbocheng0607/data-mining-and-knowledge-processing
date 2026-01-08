@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 0,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'After how many hour from drinking an antibiotic can I drink alcohol?', 'question_2': 'I have a party tonight and I took my last dose of Azithromycin this morning. Can I have a few drinks?', 'label': 1}"
+  },
+  {
+    "id": 1,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'After how many hour from drinking an antibiotic can I drink alcohol?', 'question_2': 'I vomited this morning and I am not sure if it is the side effect of my antibiotic or the alcohol I took last night...', 'label': 0}"
+  },
+  {
+    "id": 2,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Am I over weight (192.9) for my age (39)?', 'question_2': 'I am a 39 y/o male currently weighing about 193 lbs. Do you think I am overweight?', 'label': 1}"
+  },
+  {
+    "id": 3,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Am I over weight (192.9) for my age (39)?', 'question_2': 'What diet is good for losing weight? Keto or vegan?', 'label': 0}"
+  },
+  {
+    "id": 4,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Aspirin allergy - is it worth getting a bracelet?', 'question_2': 'How much Aspirin can I take for my headache without causing any side effects?', 'label': 0}"
+  },
+  {
+    "id": 5,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Aspirin allergy - is it worth getting a bracelet?', 'question_2': 'My friend told me about this bracelet for Aspirin allergy. Does it work the way they say it does?', 'label': 1}"
+  },
+  {
+    "id": 6,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"At a doctor's visit, I hit my head against a box on the wall containing hazardous materials (used syringes, used needles...). Will I get infected?\", 'question_2': 'Is it okay if I use the same syringe for my insulin shot? I need to take it thrice a day.', 'label': 0}"
+  },
+  {
+    "id": 7,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"At a doctor's visit, I hit my head against a box on the wall containing hazardous materials (used syringes, used needles...). Will I get infected?\", 'question_2': 'Today morning, I had an appointment with the doctor. After that, I saw the nurse for a shot. As I got up, her box of tools fell all over me. She sent me home saying all is okay. But I am worried about an infection. Should I schedule another appointment for any blood tests?', 'label': 1}"
+  },
+  {
+    "id": 8,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Been on antibiotics 4 5wks top high tooth dentist cld not get needle 2 freeze 2 extract in gum really hurt she said its the tissues hve 2 go bk? Plz', 'question_2': \"I am unable to get tooth extraction, my dentist is unable to give me anesthesia. Wouldn't antibiotics help with this since it has been going on for about 4-5 weeks? Should I go to ER?\", 'label': 1}"
+  },
+  {
+    "id": 9,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Been on antibiotics 4 5wks top high tooth dentist cld not get needle 2 freeze 2 extract in gum really hurt she said its the tissues hve 2 go bk? Plz', 'question_2': 'Why do I have black teeth? Should I take antibiotics? Is this an infection?', 'label': 0}"
+  },
+  {
+    "id": 10,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Can Adderall (dextroamphetamine and racemic amphetamine) cause ear pressure and slight headaches at the end of the day?', 'question_2': 'What are the side effects of Adderall? Can it cause ear problems or headache?', 'label': 1}"
+  },
+  {
+    "id": 11,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Can Adderall (dextroamphetamine and racemic amphetamine) cause ear pressure and slight headaches at the end of the day?', 'question_2': 'What is the maximum dose of Adderall that anybody can take?', 'label': 0}"
+  },
+  {
+    "id": 12,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Can coarctation of the aorta cause poor growth in height?', 'question_2': \"ECHO done today, PA says there could be a problem. I am waiting for the specialist's appointment tomorrow. What should I ask him?\", 'label': 0}"
+  },
+  {
+    "id": 13,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Can coarctation of the aorta cause poor growth in height?', 'question_2': 'I am 4\\' 8\". My mom said that I have a birth defect (coarctation of aorta). Are the two related?', 'label': 1}"
+  },
+  {
+    "id": 14,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Can doxycycline treat an ear infection?', 'question_2': 'What are the side effects of Doxycycline?', 'label': 0}"
+  },
+  {
+    "id": 15,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Can doxycycline treat an ear infection?', 'question_2': 'Which antibiotic is best for an ear infection? I have an old course of Doxycycline. Would it work?', 'label': 1}"
+  },
+  {
+    "id": 16,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"Can vinegar help drain the sinus? I've been eating balsamic vinegar dressing with my salads and I feel them draining is that normal??\", 'question_2': 'I have had sinus issues for a while now. My mom says vinegar would help with them. Is it true? I sort of tried it today...', 'label': 1}"
+  },
+  {
+    "id": 17,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"Can vinegar help drain the sinus? I've been eating balsamic vinegar dressing with my salads and I feel them draining is that normal??\", 'question_2': 'Which is the best antibiotic for sinusitis?', 'label': 0}"
+  },
+  {
+    "id": 18,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Could chiari malformation cause pituitary problems or diabetes insipidus?', 'question_2': 'Can I take insulin for my diabetes?', 'label': 0}"
+  },
+  {
+    "id": 19,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Could chiari malformation cause pituitary problems or diabetes insipidus?', 'question_2': 'What are the effects of Chiari Malformation? My cousin has diabetes and his recent reports show pitutary issues. Is that related?', 'label': 1}"
+  },
+  {
+    "id": 20,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Could homeopathy for acne help?', 'question_2': 'My doctor prescribed me Doxycycline for my pimples. How long would it take for it to work?', 'label': 0}"
+  },
+  {
+    "id": 21,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Could homeopathy for acne help?', 'question_2': 'My sister sent me Dr. Reckeweg R53 Acne Vulgaris And Pimples Drop for my zits. Are you aware if this works?', 'label': 1}"
+  },
+  {
+    "id": 22,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Could this med cause anxiety in a 12 year old?', 'question_2': 'Can I give some Aspirin to my kid for his headache?', 'label': 0}"
+  },
+  {
+    "id": 23,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Could this med cause anxiety in a 12 year old?', 'question_2': 'What are the side effects of this? Can it cause anxiety in children?', 'label': 1}"
+  },
+  {
+    "id": 24,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Could you tell me why my husband has been sweating and vomiting after injecting 30 units of lantis insulin? What should I do?', 'question_2': 'I was recently detected with high blood sugars. Do you think the doctor will prescribe me insulin? Can I request him to give me pills instead?', 'label': 0}"
+  },
+  {
+    "id": 25,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Could you tell me why my husband has been sweating and vomiting after injecting 30 units of lantis insulin? What should I do?', 'question_2': 'My husband is a Type 2 Diabetic on Lantus Insulin and Actrapid (to be taken as per his blood sugar readings. About an hour back, he took his usual 30 units of Lantus and vomited. He was sweating as well. Should we be worried?', 'label': 1}"
+  },
+  {
+    "id": 26,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Does age increase the severity of eds symptoms/problems?', 'question_2': 'I have a small penis. How to increase it in size?', 'label': 0}"
+  },
+  {
+    "id": 27,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Does age increase the severity of eds symptoms/problems?', 'question_2': 'I think I have ED. Would this worsen as I grow old?', 'label': 1}"
+  },
+  {
+    "id": 28,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Does dermonu work for acne scars?', 'question_2': 'Hey! I have been using Dermonu for about a week now. How soon should I see the results?', 'label': 1}"
+  },
+  {
+    "id": 29,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Does dermonu work for acne scars?', 'question_2': 'I have acne ever since I was a teen. Will these go away on their own?', 'label': 0}"
+  },
+  {
+    "id": 30,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"Extension from my last question. There's vaginal discharge too so ce I'm ovulating. Could that cause the itching?\", 'question_2': 'Hey quick question. Is it normal to have itching during ovulation? Esp if there is a vaginal discharge?', 'label': 1}"
+  },
+  {
+    "id": 31,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"Extension from my last question. There's vaginal discharge too so ce I'm ovulating. Could that cause the itching?\", 'question_2': 'I have a white vaginal discharge for 2 days now, do I have an STD? Should I get an appointment?', 'label': 0}"
+  },
+  {
+    "id": 32,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"Feeling frequent deja vu. I've had maybe 3 panic attack with in the past couple months that has left me a bit anxious and was wondering if it's that?\", 'question_2': 'Recurrent panic attacks, feeling of deja vu, anxiety. Lasting fora few months now. Is this something to worry about?', 'label': 1}"
+  },
+  {
+    "id": 33,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"Feeling frequent deja vu. I've had maybe 3 panic attack with in the past couple months that has left me a bit anxious and was wondering if it's that?\", 'question_2': 'Why do I have anxiety when I go in an elevator?', 'label': 0}"
+  },
+  {
+    "id": 34,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"Have neck/back issues for months & had muscle cramps in calves. Stressed. Have (anxiety) BP is somewhat healthy. Yesterday felt tingly in both hands & shaky. In 20s .. Now it's off & on . Any ideas?\", 'question_2': 'I have neck pain and fever. Is this meningitis?', 'label': 0}"
+  },
+  {
+    "id": 35,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"Have neck/back issues for months & had muscle cramps in calves. Stressed. Have (anxiety) BP is somewhat healthy. Yesterday felt tingly in both hands & shaky. In 20s .. Now it's off & on . Any ideas?\", 'question_2': 'Previous medical issues: anxiety, stress, backache, neck pain, muscle cramps for months. Normal blood pressure. Is it normal to have some tingling in the hands?', 'label': 1}"
+  },
+  {
+    "id": 36,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Hello, I have had an ultra sound of the testicles and the inguinal area. No trace of hernia or adenopthy. The results came back completely normal. My doctor looked at it and felt it twice. He said it is definitely not a hernia and it is just slightly bigg', 'question_2': 'I had my routine appointment yesterday and my doctor said the swelling near the crotch is not hernia. Ultrasound did not show anything. Is it possible to still have hernia or lymph node swelling if the ultrasound is negative for it?', 'label': 1}"
+  },
+  {
+    "id": 37,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Hello, I have had an ultra sound of the testicles and the inguinal area. No trace of hernia or adenopthy. The results came back completely normal. My doctor looked at it and felt it twice. He said it is definitely not a hernia and it is just slightly bigg', 'question_2': 'What is the treatment for hernia repair? Is an ultrasound necessary for it? Asking for a friend.', 'label': 0}"
+  },
+  {
+    "id": 38,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"How can someone's happiness level affect someone's health?\", 'question_2': 'Can staying happy improve my health? What specific steps should I take?', 'label': 1}"
+  },
+  {
+    "id": 39,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"How can someone's happiness level affect someone's health?\", 'question_2': 'Hey following up on this. Doctor says the results are normal and it could be stress. Should I take another opinion?', 'label': 0}"
+  },
+  {
+    "id": 40,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How common is it to have physical anxiety symptoms without feeling anxious?', 'question_2': 'Breathing exercises are not helping with my anxiety. Should I go to the ER?', 'label': 0}"
+  },
+  {
+    "id": 41,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How common is it to have physical anxiety symptoms without feeling anxious?', 'question_2': 'I have tremors and chest pain. But I am not feeling anxious. Do you think that is normal?', 'label': 1}"
+  },
+  {
+    "id": 42,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How do add and ADHD differ?', 'question_2': 'Are ADD and ADHD the same? My sister is diagnosed with ADD. So looking out for some stuff to read through.', 'label': 1}"
+  },
+  {
+    "id": 43,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How do add and ADHD differ?', 'question_2': 'What are the side effects of the treatment for ADHD?', 'label': 0}"
+  },
+  {
+    "id": 44,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How do I know if I have depression and anxiety?', 'question_2': 'Can CBT be used to treat anxiety?', 'label': 0}"
+  },
+  {
+    "id": 45,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How do I know if I have depression and anxiety?', 'question_2': 'What are the symptoms of depression and anxiety?', 'label': 1}"
+  },
+  {
+    "id": 46,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How long does it take for herpes to break out?', 'question_2': 'Can using condoms prevent transmission of herpes? I have a bump on the corner of my lip and I am a little worried. A little help please?', 'label': 0}"
+  },
+  {
+    "id": 47,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How long does it take for herpes to break out?', 'question_2': 'I had unprotected sex on the 7th of this month. Is there a specific time that the first outbreak occurs?', 'label': 1}"
+  },
+  {
+    "id": 48,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"How many tylenol (acetaminophen) 3's are equal to  a percocet?\", 'question_2': 'I am allergic to Percocet. What else can the doctor prescribe me for my pain? Not sure if Tylenol would do the trick.', 'label': 0}"
+  },
+  {
+    "id": 49,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"How many tylenol (acetaminophen) 3's are equal to  a percocet?\", 'question_2': 'I am out of Percocet, how many Tylenol pills should I take to give a similar amount of pain relief?', 'label': 1}"
+  },
+  {
+    "id": 50,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How much time off work do I take after an ACL reconstruction?', 'question_2': 'I need ACL reconstructive surgery. What is the recovery process like? How much time should I take off?', 'label': 1}"
+  },
+  {
+    "id": 51,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How much time off work do I take after an ACL reconstruction?', 'question_2': 'I twisted my knee at work and it is very swollen but I can walk on it. Could I have torn my ACL?', 'label': 0}"
+  },
+  {
+    "id": 52,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How should the drug methotrexate affect the cells of the body regarding treatment of arthritis?', 'question_2': 'I fell down 2 months back and my knee is swollen even now. Is this arthritis?', 'label': 0}"
+  },
+  {
+    "id": 53,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How should the drug methotrexate affect the cells of the body regarding treatment of arthritis?', 'question_2': 'I have arthritis and have been prescribed with Methotrexate. How does it work? How long will it take to show its effects?', 'label': 1}"
+  },
+  {
+    "id": 54,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How to deal with someone acting childish?', 'question_2': 'My girlfriend is giving me a hard time. She throws tantrums literally every time we go out. It is embarassing. What do I do to make her see this?', 'label': 1}"
+  },
+  {
+    "id": 55,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How to deal with someone acting childish?', 'question_2': 'What are the different types of personalities? Is being immature one of them?', 'label': 0}"
+  },
+  {
+    "id": 56,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How to tell what I am having an allergic reaction to?', 'question_2': 'Can Benadryl help with an itching?', 'label': 0}"
+  },
+  {
+    "id": 57,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'How to tell what I am having an allergic reaction to?', 'question_2': \"I have no idea what's causing these bumps on my body. Is there a specific test that can detect this?\", 'label': 1}"
+  },
+  {
+    "id": 58,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'I am currently on minocin (minocycline) to treat my acne but I think I am getting itchy hives?', 'question_2': 'Is hives a common side effect of Minocin? Not sure if this redness is something I should be concerned about?', 'label': 1}"
+  },
+  {
+    "id": 59,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'I am currently on minocin (minocycline) to treat my acne but I think I am getting itchy hives?', 'question_2': 'What can I use for hives on my arm? Is Benadryl okay while taking antibiotics?', 'label': 0}"
+  },
+  {
+    "id": 60,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"If I had hepatitis a, does that mean I can't drink alcohol for a certain number of weeks afterwards?\", 'question_2': 'Can Hep A spread via sharing cigarettes or alcohol bottoes of an infected person?', 'label': 0}"
+  },
+  {
+    "id": 61,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"If I had hepatitis a, does that mean I can't drink alcohol for a certain number of weeks afterwards?\", 'question_2': 'How soon can I drink alcohol after being tested positive for Hep A?', 'label': 1}"
+  },
+  {
+    "id": 62,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'I get one or two acne errupting each month.How do I prevent them?Also the acne leaves scars on my skin. Is there any off the shelf product i could try', 'question_2': 'I have a healed scar on my leg. Would lemon juice help with it?', 'label': 0}"
+  },
+  {
+    "id": 63,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'I get one or two acne errupting each month.How do I prevent them?Also the acne leaves scars on my skin. Is there any off the shelf product i could try', 'question_2': 'What are some home remedies I can use for scars on my face. I have been struggling with acne for quite some time now. :( ', 'label': 1}"
+  },
+  {
+    "id": 64,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"I got my period twice within 3 weeks, for the second time within 4 months. Why? I haven't been stressed or changed my exercise plan or diet recently..\", 'question_2': \"Can birth control shot cause your period to become irregular? I have spotting and I'm not sure if it is related.\", 'label': 0}"
+  },
+  {
+    "id": 65,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"I got my period twice within 3 weeks, for the second time within 4 months. Why? I haven't been stressed or changed my exercise plan or diet recently..\", 'question_2': \"I am a 19 y/o woman who regularly exercises and has a balanced diet. I take multivitamins too. Not sexually active, not on any medications. Lately, my period has been more frequent. This is the 4th month since when it started. I'm a little worried.\", 'label': 1}"
+  },
+  {
+    "id": 66,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'I had arthroscopic surgery on my left knee almost a month ago but it seems to be filling up with synovial fluid, shoulde i go back to work or wait until i see the dr.?', 'question_2': 'How much does it cost to get an arthroscopic knee surgery done? ', 'label': 0}"
+  },
+  {
+    "id": 67,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'I had arthroscopic surgery on my left knee almost a month ago but it seems to be filling up with synovial fluid, shoulde i go back to work or wait until i see the dr.?', 'question_2': 'How soon can I go to work after an arthroscopic knee surgery? Also, how long does the swelling last? Mine seems to be swelling more and more everyday. :(', 'label': 1}"
+  },
+  {
+    "id": 68,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'I have tinea versicolor in the testicles and tip of penis. It gets itchy and dry. The doctor sent me a salycilic acid wash. Makes sense?', 'question_2': 'I have itchy and dry discolored patches on the penis and testicles. Doctor thinks it is fungal infection (tinea) and prescribed with CeraVe’s Salicylic Acid Cleanser. Will it work?', 'label': 1}"
+  },
+  {
+    "id": 69,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'I have tinea versicolor in the testicles and tip of penis. It gets itchy and dry. The doctor sent me a salycilic acid wash. Makes sense?', 'question_2': 'Salicylic acid washes did not help me with my cystic acne. Should I ask for antibiotics?', 'label': 0}"
+  },
+  {
+    "id": 70,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"I'm 16 and my left testicle started having somewhat severe pain in it, it hurts more than extremely when I walk and it hits my pants I can't drive help?\", 'question_2': 'Does redness of the testicles mean cancer?', 'label': 0}"
+  },
+  {
+    "id": 71,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"I'm 16 and my left testicle started having somewhat severe pain in it, it hurts more than extremely when I walk and it hits my pants I can't drive help?\", 'question_2': \"My left ball hurts and does more when I am walking or if it rubs against my shorts. I am only 16. What's going on?\", 'label': 1}"
+  },
+  {
+    "id": 72,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"I'm taking anxiety and depression medicine to avoid panic attacks mainly & avoid er. Can i take more than 0.5 if i feel panic and 0.5 mg doesn't work?\", 'question_2': 'Can CBT be used to treat anxiety?', 'label': 0}"
+  },
+  {
+    "id": 73,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"I'm taking anxiety and depression medicine to avoid panic attacks mainly & avoid er. Can i take more than 0.5 if i feel panic and 0.5 mg doesn't work?\", 'question_2': 'I have been on medications for anxiety and depression for about 2 months now. I still have panic attacks. Does this mean I can take a higher dose than my usual 0.5 mg?', 'label': 1}"
+  },
+  {
+    "id": 74,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Is 4 mg intuniv & 2mgrisperdal too much for a 5 1/2 yr old, im worried..His neurologist prescibed for pddnos & adhd?', 'question_2': 'What is the maximum dose of Guanfacine and Risperidal in kids?', 'label': 1}"
+  },
+  {
+    "id": 75,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Is 4 mg intuniv & 2mgrisperdal too much for a 5 1/2 yr old, im worried..His neurologist prescibed for pddnos & adhd?', 'question_2': 'Which medications can Risperidal interact with? I started it 2 days back and I just want to be careful.', 'label': 0}"
+  },
+  {
+    "id": 76,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Is aloe vera juice good for hypertension?', 'question_2': 'Hey! Visited the doctor today, he said my blood pressure is 150/90 mmHg. Did not prescribe anything, just told to exercise and diet. Wondering if aloe vera juice would help?', 'label': 1}"
+  },
+  {
+    "id": 77,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Is aloe vera juice good for hypertension?', 'question_2': 'Is aloe vera good for the acne on my face and arms?', 'label': 0}"
+  },
+  {
+    "id": 78,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Is fecal bacteria really unhealthy compared to other bacteria when you are pregnant?', 'question_2': 'Can I take prenatal pills for a healthier pregnancy?', 'label': 0}"
+  },
+  {
+    "id": 79,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Is fecal bacteria really unhealthy compared to other bacteria when you are pregnant?', 'question_2': 'I am 12 weeks pregnant and went to a beach yesterday. I have read that fecal bacteria in the beaches can be harmful in pregnancy. Is it so?', 'label': 1}"
+  },
+  {
+    "id": 80,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Is hypno-therapy dangeorus?', 'question_2': 'Are effects of hypno-therapy permanent? I heard they can be dangerous. Is it true?', 'label': 1}"
+  },
+  {
+    "id": 81,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Is hypno-therapy dangeorus?', 'question_2': 'I have anxiety and my doctor advised breathing exercises. I am considering hypno-therapy.', 'label': 0}"
+  },
+  {
+    "id": 82,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Is it normal to have nausea and loss of appetite when on your period?', 'question_2': 'Can somebody be pregnant when on their period?', 'label': 0}"
+  },
+  {
+    "id": 83,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Is it normal to have nausea and loss of appetite when on your period?', 'question_2': \"Hey doctor! Started my period yesterday. I feel like puking all the time and don't have any appetite. How can I treat this?\", 'label': 1}"
+  },
+  {
+    "id": 84,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'My child has low alkaline phosphatase level on his lab results. Why?', 'question_2': 'Can liver function tests detect cancer?', 'label': 0}"
+  },
+  {
+    "id": 85,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'My child has low alkaline phosphatase level on his lab results. Why?', 'question_2': \"Hey! Jason's reports are back. It shows alkaline phosphatase level: 40 IU/L. Is it low for a child? Should we see the doctor sooner?\", 'label': 1}"
+  },
+  {
+    "id": 86,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'My husband has chronic itching w/ no rashes/hives.He has seen an allergist, dermatologist, acupuncturist, and therapist. Bloodwrk negative any ideas?', 'question_2': 'Not sure what this sounds like: Itching for 5+ years, no rashes, no hives. Blood tests normal. Seen all specialists including skin doctor, acupuncturist, allergy doctor AND a therapist.', 'label': 1}"
+  },
+  {
+    "id": 87,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'My husband has chronic itching w/ no rashes/hives.He has seen an allergist, dermatologist, acupuncturist, and therapist. Bloodwrk negative any ideas?', 'question_2': 'What is the treatment for psoariasis?', 'label': 0}"
+  },
+  {
+    "id": 88,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'My six year old daughter has been on antibiotics over 48hours and started running a fever over 101 and she says her head hurts. Should I take her back in? Given antibiotics for sinus infection but has been getting stuff up when coughing. She has a hist', 'question_2': \"If there is persistent fever even after taking 4 doses of antibiotics (over 48 hours), does it mean it is not working? Cough is the same as it was earlier. Should we go back to the ER? She's 6, I can't see her like this. :( \", 'label': 1}"
+  },
+  {
+    "id": 89,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'My six year old daughter has been on antibiotics over 48hours and started running a fever over 101 and she says her head hurts. Should I take her back in? Given antibiotics for sinus infection but has been getting stuff up when coughing. She has a hist', 'question_2': 'Should antibiotics be prescribed to children below the age of 10 years?', 'label': 0}"
+  },
+  {
+    "id": 90,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Q. Hi, I am almost 12 weeks pregnant and my food had tiny particles of plastic (by mistake) so I am worried; in case I accidentally swallowed some : (?', 'question_2': 'I just realized I ingested some shreds of plastic film with my food. Would it harm my baby? I am due for my 3 month appointment tomorrow. Should I ask the doctor?', 'label': 1}"
+  },
+  {
+    "id": 91,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Q. Hi, I am almost 12 weeks pregnant and my food had tiny particles of plastic (by mistake) so I am worried; in case I accidentally swallowed some : (?', 'question_2': 'Is it healthy to eat fish during the first trimester of pregnancy? I just got some yesterday and opened the plastic foil. Though I should ask before eating it.', 'label': 0}"
+  },
+  {
+    "id": 92,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Screaky voice. How can I get a more masculine voice?', 'question_2': 'My voice seems very high pitched as compared to the rest in my class. Is there a problem with me? What can I do to make it better? Are there any supplements to help?', 'label': 1}"
+  },
+  {
+    "id": 93,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Screaky voice. How can I get a more masculine voice?', 'question_2': \"When do puberty changes in men begin? I'm annoyed with my short height, short size of my penis and feminine voice. :(\", 'label': 0}"
+  },
+  {
+    "id": 94,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Since I was a child my joints have always clicked but over the years it has got very painful special when it rains or I am cold? How do I fix?', 'question_2': 'I am currently 17 y/o. I have no past history of joint issues. I have started experiencing pain in my joints during rainy or cold season. Is it related to my childhood habit of clicking my joints?', 'label': 1}"
+  },
+  {
+    "id": 95,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Since I was a child my joints have always clicked but over the years it has got very painful special when it rains or I am cold? How do I fix?', 'question_2': 'My fingers are very long and I think I can extend them abnormally. Is this something to be worried about. I have no pain or swelling.', 'label': 0}"
+  },
+  {
+    "id": 96,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Was treated for PID caused by BV only with one dose of azythromyacin and injection of antibiotics. PID never went away. What should i do?', 'question_2': 'I have itching and vaginal discharge. Do I have yeast or is it something serious?', 'label': 0}"
+  },
+  {
+    "id": 97,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Was treated for PID caused by BV only with one dose of azythromyacin and injection of antibiotics. PID never went away. What should i do?', 'question_2': 'Is a single dose of Azithromycin helpful in treating PID? I already took it along with antibiotic injection. But I still have the symptoms. :( ', 'label': 1}"
+  },
+  {
+    "id": 98,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What are the causes of perianal abscess?', 'question_2': 'Hey! Wondering if unprotected sex can cause abscess in the anal hole? What else could cause it?', 'label': 1}"
+  },
+  {
+    "id": 99,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What are the causes of perianal abscess?', 'question_2': 'I think I have a hemorrhoid. Not sure but I am having pus from the anus. Can it be an abscess?', 'label': 0}"
+  },
+  {
+    "id": 100,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What does a doctor do in externsl cronic anal fissure and pls tell me the process of sugery of cronic anal fissure outside my anal there is one small?', 'question_2': 'I have bloody diarrhea for 2 days. Should I go to the ER?', 'label': 0}"
+  },
+  {
+    "id": 101,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What does a doctor do in externsl cronic anal fissure and pls tell me the process of sugery of cronic anal fissure outside my anal there is one small?', 'question_2': 'I think I have anal fissures. I have been having them for quite some time now. I have an appointment tomorrow. What treatment should I discuss with the doctor? Surgery or medical?', 'label': 1}"
+  },
+  {
+    "id": 102,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What do you recommend to treat a severed posterior longitudinal ligament?', 'question_2': 'I am doing a project on the vertebral column. Can you help me?', 'label': 0}"
+  },
+  {
+    "id": 103,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What do you recommend to treat a severed posterior longitudinal ligament?', 'question_2': 'My MRI report is out and it shows Post Longitudnal lig tear. Is there a treatment for this?', 'label': 1}"
+  },
+  {
+    "id": 104,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What is mecoblamin? What is this medicine usus for?  My mother is diabetic patient, does this medicine useful? Thank you in advance', 'question_2': 'Hey! And update on the numbness and tingling I had in my foot. My doctor thinks it is a nerve issue and prescribed me Vit B12 injections.', 'label': 0}"
+  },
+  {
+    "id": 105,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What is mecoblamin? What is this medicine usus for?  My mother is diabetic patient, does this medicine useful? Thank you in advance', 'question_2': 'My mom is diabetic. She was recently advised to take Mecobalamin. I am not sure how it will help her. Any ideas?', 'label': 1}"
+  },
+  {
+    "id": 106,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What is the cleanest/safest SSRI for general stress-induced anxiety?', 'question_2': 'Are SSRIs the best treatment for stress/anxiety? Which one is the best?', 'label': 1}"
+  },
+  {
+    "id": 107,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What is the cleanest/safest SSRI for general stress-induced anxiety?', 'question_2': 'Why do I have anxiety when I go in an elevator?', 'label': 0}"
+  },
+  {
+    "id": 108,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What is the definition or description of: activity modification?', 'question_2': 'How much physical activity is an adult required to do every day?', 'label': 0}"
+  },
+  {
+    "id": 109,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What is the definition or description of: activity modification?', 'question_2': 'What are some exercises and changes to lifestyle that I can do? I\\'m not sure but the doctor has advised me \"activity modification\". What does it mean?', 'label': 1}"
+  },
+  {
+    "id": 110,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Whats a type 1 shellfish allergy?', 'question_2': 'Are there different types of shellfish allergies? I have been diagnosed with type 1. What does it mean?', 'label': 1}"
+  },
+  {
+    "id": 111,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Whats a type 1 shellfish allergy?', 'question_2': 'Can I eat fish in second trimester of pregnancy?', 'label': 0}"
+  },
+  {
+    "id": 112,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What should I do if I have an allergy of sneezing when i wake upplease tell me what type of disease or allergy it is?', 'question_2': 'I cleaned my room and started sneezing. What can I take for it?', 'label': 0}"
+  },
+  {
+    "id": 113,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What should I do if I have an allergy of sneezing when i wake upplease tell me what type of disease or allergy it is?', 'question_2': 'Lately, I have been sneezing a lot. Not sure if it is just allergy or something major. What do you think?', 'label': 1}"
+  },
+  {
+    "id": 114,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What specific exercises would help bursitis of the suprapatellar?', 'question_2': 'Can I take any medication for pain due to suprapatellar bursitis? Unable to exercise. :(', 'label': 0}"
+  },
+  {
+    "id": 115,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What specific exercises would help bursitis of the suprapatellar?', 'question_2': 'Hey doc! My doctor diagnosed me with suprapatellar bursitis. Are there any exercises that I can do at home?', 'label': 1}"
+  },
+  {
+    "id": 116,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What to do if I have hypertension, depression of lost love, completely broke. what to do?', 'question_2': 'I recently lost my job and the love of my life. The RN who saw me yesterday said I have high blood pressure. Will I be diagnosed with depression?', 'label': 1}"
+  },
+  {
+    "id": 117,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'What to do if I have hypertension, depression of lost love, completely broke. what to do?', 'question_2': 'Whenever I look at girls, I get palpitations and I get super-nervous. I think I have a high blood pressure when this happens too. Is this normal?', 'label': 0}"
+  },
+  {
+    "id": 118,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Which hormones are responsible for giving you a male features on your face?', 'question_2': 'Can I take some hormones to make my face more masculine? I just want to impress my girlfriend. :D', 'label': 1}"
+  },
+  {
+    "id": 119,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Which hormones are responsible for giving you a male features on your face?', 'question_2': 'Can Oral contraceptive pills cause a woman to look less masculine?', 'label': 0}"
+  },
+  {
+    "id": 120,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Which treatment works the best and fastest for aortic regurgitation?', 'question_2': 'I have chest pain and breathing difficulty. Do I have a heart disease?', 'label': 0}"
+  },
+  {
+    "id": 121,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Which treatment works the best and fastest for aortic regurgitation?', 'question_2': 'My ECHO report shows Aortic Regurgitation. How is this treated? I already have an appointment on Friday.', 'label': 1}"
+  },
+  {
+    "id": 122,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"Why does my arm always fall asleep? Like to the point where i can't move it at all\", 'question_2': 'I have neck pain and arm numbness. Are both related?', 'label': 0}"
+  },
+  {
+    "id": 123,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': \"Why does my arm always fall asleep? Like to the point where i can't move it at all\", 'question_2': 'Is it normal for my arm to feel numb all the time? I cannot even move it. :( ', 'label': 1}"
+  },
+  {
+    "id": 124,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Why do I have white pigmentation skin colour around my anus and extreme itching and blisters around the anus and anal cleft?', 'question_2': 'Hey! I observed recently that the skin near the butthole is white and extremely itchy. Is it normal? If not, what could be the cause?', 'label': 1}"
+  },
+  {
+    "id": 125,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Why do I have white pigmentation skin colour around my anus and extreme itching and blisters around the anus and anal cleft?', 'question_2': \"Isn't anal sex the only reason for HIV transmission?\", 'label': 0}"
+  },
+  {
+    "id": 126,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Will taking birth control pills for treatment of dysmenorrhea affect my fertility later once married?', 'question_2': 'I have irregular periods and get severe pain when on my period. My doctor has prescribed me with Sprintec. My boyfriend is a little concerned of the long term effects. Will we be able to conceive once I stop it?', 'label': 1}"
+  },
+  {
+    "id": 127,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 1, 'question_1': 'Will taking birth control pills for treatment of dysmenorrhea affect my fertility later once married?', 'question_2': 'Is painful periods common with birth control pills?', 'label': 0}"
+  },
+  {
+    "id": 128,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': '35 years old female no heart problems, sharp pain in chest/heart. Only last a min. Hits anytime driving sitting takes my breath away, happening more?', 'question_2': 'How does a heart attack present in a 36 year old female?', 'label': 0}"
+  },
+  {
+    "id": 129,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': '35 years old female no heart problems, sharp pain in chest/heart. Only last a min. Hits anytime driving sitting takes my breath away, happening more?', 'question_2': 'Very short lasting but acute chest pains for a few weeks now, with no past history of chest/cardiac disease could indicate something serious?', 'label': 1}"
+  },
+  {
+    "id": 130,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'A doctor prescribed voren supp 12.5mg for my 3-year-old boy for fever. Isnt voren used for post-op inflammatn?', 'question_2': 'Can voren that is used for post op inflammation be also prescribed for a fever in a kid?', 'label': 1}"
+  },
+  {
+    "id": 131,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'A doctor prescribed voren supp 12.5mg for my 3-year-old boy for fever. Isnt voren used for post-op inflammatn?', 'question_2': 'My 3 year old has a high grade fever for 2 days now, what should I do?', 'label': 0}"
+  },
+  {
+    "id": 132,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'After I had intercourse with hubby I noticed slight fresh blood and burning sensation and urge to urinate. What might be the cause?', 'question_2': 'I am 9 wks pregnant and just had some bleeding today, after sex. is it dangerous? Will me baby be okay?', 'label': 0}"
+  },
+  {
+    "id": 133,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'After I had intercourse with hubby I noticed slight fresh blood and burning sensation and urge to urinate. What might be the cause?', 'question_2': \"Okay, so 1st, this has never happened before. But after doing it with my husband today, I've had some bleeding, ithcing and an urgency to pee! Is it a UTI?\", 'label': 1}"
+  },
+  {
+    "id": 134,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'After two weeks of oral surgery, my cheek is still swollen and I feel hard lumps on the lower part. It also itches outside. Help?', 'question_2': 'Is cheek swelling and slight itching normal after 2 weeks of oral surgery?', 'label': 1}"
+  },
+  {
+    "id": 135,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'After two weeks of oral surgery, my cheek is still swollen and I feel hard lumps on the lower part. It also itches outside. Help?', 'question_2': 'What is the expected recovery time after an oral surgery? When can I get on with a normal life and normal diet?', 'label': 0}"
+  },
+  {
+    "id": 136,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Always use birth control, always use condoms with spermicide, always pull out with condom, but my period is late. Stress from college or pregnancy?', 'question_2': 'I always have protected sex but my period is still late, could I be pregnant?', 'label': 1}"
+  },
+  {
+    "id": 137,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Always use birth control, always use condoms with spermicide, always pull out with condom, but my period is late. Stress from college or pregnancy?', 'question_2': 'I missed my pills for 2 days in a row... Can I get pregnant because of this?', 'label': 0}"
+  },
+  {
+    "id": 138,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Any reliable blood test for ovarian cancer?', 'question_2': 'Can one detect ovarian cancer with a blood test?', 'label': 1}"
+  },
+  {
+    "id": 139,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Any reliable blood test for ovarian cancer?', 'question_2': 'What is the gold standard test to detect Ovarian cancer?', 'label': 0}"
+  },
+  {
+    "id": 140,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Been having chest pains a lot lately especially when i sit in certain positions ?', 'question_2': 'Can anxiety cause chest pain?', 'label': 0}"
+  },
+  {
+    "id": 141,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Been having chest pains a lot lately especially when i sit in certain positions ?', 'question_2': 'What could cause chest pain, especially on sitting in a certain position?', 'label': 1}"
+  },
+  {
+    "id": 142,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Been having this tenderness and pain in my breast for almost weeks....Not pregnant too. What coukd it be?', 'question_2': 'Hi! I am a 24 year old woman and I have been experiencing some pain in my breasts, both sides for a couple of months now. I am not sexually active curently. Why the pain then?', 'label': 1}"
+  },
+  {
+    "id": 143,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Been having this tenderness and pain in my breast for almost weeks....Not pregnant too. What coukd it be?', 'question_2': 'Is breast pain and tenderness a sign of breast cancer?', 'label': 0}"
+  },
+  {
+    "id": 144,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Borderline changes to Brain MRI in 1 yr being referred to a neuroradiologist does this mean something sinister?', 'question_2': \"I am a 50 year old male and my PCP just informed me that my latest MRI has picked up some brain changes which weren't there a year back and has referred me to a neuroradiologist. Am I dying?\", 'label': 1}"
+  },
+  {
+    "id": 145,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Borderline changes to Brain MRI in 1 yr being referred to a neuroradiologist does this mean something sinister?', 'question_2': 'What kind of changes are normal with age as seen on an MRI of the brain?', 'label': 0}"
+  },
+  {
+    "id": 146,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Both arms numb no chest pain just a lil dizzy. And a little heart burn I have gastritis and back arthritis.', 'question_2': 'I have been experiencing some biltaeral arm numbness, dizziness, heartburn but no chest pain. What could it mean?', 'label': 1}"
+  },
+  {
+    "id": 147,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Both arms numb no chest pain just a lil dizzy. And a little heart burn I have gastritis and back arthritis.', 'question_2': 'What are the symptoms of cervical spondylosis?', 'label': 0}"
+  },
+  {
+    "id": 148,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Brain epidermoid, is it the same as a  meningioma tumor the difference between the two       3cm brain stem / 8cm front lobe?', 'question_2': 'Is a brain epidermoid and a meningioma one and the same thing?', 'label': 1}"
+  },
+  {
+    "id": 149,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Brain epidermoid, is it the same as a  meningioma tumor the difference between the two       3cm brain stem / 8cm front lobe?', 'question_2': 'Is surgery the only treatment option for a brain epidermoid or a meningioma?', 'label': 0}"
+  },
+  {
+    "id": 150,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Bright red blood on TP after first wipe after BM; then other wipes no more blood. I drink way to much pop and very little water...if that matters. ?', 'question_2': 'I had red colored tissue like thing in my stool. What could it be?', 'label': 0}"
+  },
+  {
+    "id": 151,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Bright red blood on TP after first wipe after BM; then other wipes no more blood. I drink way to much pop and very little water...if that matters. ?', 'question_2': 'What does blood in stool mean?', 'label': 1}"
+  },
+  {
+    "id": 152,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'C4-5 right uncovertebral osteophyte/disc bulge complex  broad disc bulge right neural foraminal stenosis & abutment of ventral cervical cord. Meaning?', 'question_2': 'Can a simple injury to the neck, I bumped into someone the other day, can it lead to vsible changes on an MRI?', 'label': 0}"
+  },
+  {
+    "id": 153,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'C4-5 right uncovertebral osteophyte/disc bulge complex  broad disc bulge right neural foraminal stenosis & abutment of ventral cervical cord. Meaning?', 'question_2': 'My MRI shows C4-5 right uncovertebral osteophyte/disc bulge complex  broad disc bulge right neural foraminal stenosis & abutment of ventral cervical cord. What does this mean?', 'label': 1}"
+  },
+  {
+    "id": 154,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can a menstrual blood clot travel to your heart or lungs like other blood clots can?', 'question_2': 'I am really scared about blood clots, can a clot from my period cause a stroke or an embolism?', 'label': 1}"
+  },
+  {
+    "id": 155,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can a menstrual blood clot travel to your heart or lungs like other blood clots can?', 'question_2': 'I have been having a lot of clots in my period. What does that mean?', 'label': 0}"
+  },
+  {
+    "id": 156,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can Celiac Disease mimic MS even after being treated with a strict gluten-free diet? Could my untreated Celiac have caused my brain lesions?', 'question_2': 'Does a strict gluten free diet help in complete control of Celiac disease?', 'label': 0}"
+  },
+  {
+    "id": 157,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can Celiac Disease mimic MS even after being treated with a strict gluten-free diet? Could my untreated Celiac have caused my brain lesions?', 'question_2': 'Do MS and celiac disease have similar presenting neurological lesions?', 'label': 1}"
+  },
+  {
+    "id": 158,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can fibroadenomas turn into breast cancer?', 'question_2': 'Are fibroadenomas malignant?', 'label': 1}"
+  },
+  {
+    "id": 159,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can fibroadenomas turn into breast cancer?', 'question_2': 'What are the treatment modalities available for a fibroadenoma?', 'label': 0}"
+  },
+  {
+    "id": 160,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can kidney polysystic be cured?', 'question_2': 'Can polycystic ovarian disease be cured?', 'label': 0}"
+  },
+  {
+    "id": 161,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can kidney polysystic be cured?', 'question_2': 'Is there any cure for Polycystic kidney, in fact is any treatment needed?', 'label': 1}"
+  },
+  {
+    "id": 162,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can one get rid of type 2 diabetes with excercise and a good diet?', 'question_2': 'Is it imperative that one takes medication for Type 2 diabetes control or is diet and exercise modification enough?', 'label': 1}"
+  },
+  {
+    "id": 163,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can one get rid of type 2 diabetes with excercise and a good diet?', 'question_2': 'Is it possible to completely cure Type 2 diabetes?', 'label': 0}"
+  },
+  {
+    "id": 164,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Can you please tell me why it'simportant to promote healthy eating for children and young people?\", 'question_2': \"Can't healthy eating be inculcated at a later age, say adulthood or should ir be started at a young age?\", 'label': 1}"
+  },
+  {
+    "id": 165,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Can you please tell me why it'simportant to promote healthy eating for children and young people?\", 'question_2': 'What is the average calorie intake for a young teen?', 'label': 0}"
+  },
+  {
+    "id": 166,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can you tell me how is an echocardiography performed?', 'question_2': 'I have an Echocardiography scheduled for tomorrow, I am a bit worried, could you please walk me through the process for some peace of mind?', 'label': 1}"
+  },
+  {
+    "id": 167,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can you tell me how is an echocardiography performed?', 'question_2': 'I have an Echocardiography scheduled for tomorrow, why would my doctor have scheuled one?', 'label': 0}"
+  },
+  {
+    "id": 168,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can you tell me the names of health care institutions or pharmacies known for compounding voriconazole 1% eye drops solution ?', 'question_2': 'How can I find any good health care institutions or pharmacies known for compounding voriconazole 1% eye drops solution ?', 'label': 1}"
+  },
+  {
+    "id": 169,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Can you tell me the names of health care institutions or pharmacies known for compounding voriconazole 1% eye drops solution ?', 'question_2': 'What is Voriconazole 1% eye drop solution typically used for?', 'label': 0}"
+  },
+  {
+    "id": 170,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Could my sinus allergies make it hard to breathe?', 'question_2': 'Are simple allergies associated with breathing issues too?', 'label': 1}"
+  },
+  {
+    "id": 171,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Could my sinus allergies make it hard to breathe?', 'question_2': 'Do all breathing issues in teens mean asthma?', 'label': 0}"
+  },
+  {
+    "id": 172,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Could the symptoms of caffeine overdose will remain more than 2 month, even if we already stop the intake of caffeine?', 'question_2': 'How long do the symptyoms of caffeine overdose stay for?', 'label': 1}"
+  },
+  {
+    "id": 173,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Could the symptoms of caffeine overdose will remain more than 2 month, even if we already stop the intake of caffeine?', 'question_2': 'What are the symptoms of caffeine overdose? Do I need to see a doctor for them?', 'label': 0}"
+  },
+  {
+    "id": 174,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Could walking on a soft mattress contribute to bowlegged-ness?', 'question_2': 'I think my son might be developing some bow legs, could walking on soft mattreses have anything to do with it?', 'label': 1}"
+  },
+  {
+    "id": 175,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Could walking on a soft mattress contribute to bowlegged-ness?', 'question_2': 'What is bowleggedness, how is it diagnosed?', 'label': 0}"
+  },
+  {
+    "id": 176,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Dear Dr, feeling in my eyes lights are too bright feel dizzy with very sore sides of neck front and tight jaw knot in back of neck sleep apnea 6 weeks?', 'question_2': 'Been having a headache, dizziness and some photophobia recently, what could it be?', 'label': 0}"
+  },
+  {
+    "id": 177,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Dear Dr, feeling in my eyes lights are too bright feel dizzy with very sore sides of neck front and tight jaw knot in back of neck sleep apnea 6 weeks?', 'question_2': 'I have been having a lot of unrelated symotoms for a couple of months now. Can you help? I have sleep apnea, then some neck and jaw soreness, occasional dizziness and photophobia too ', 'label': 1}"
+  },
+  {
+    "id": 178,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does anyone know what to do with a child around the age of 13 who suffers from serious anxiety?', 'question_2': 'Does anxiety present differently in teens vs adults?', 'label': 0}"
+  },
+  {
+    "id": 179,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does anyone know what to do with a child around the age of 13 who suffers from serious anxiety?', 'question_2': 'What treatment options are avaiable for a yound teen suffering from severe anxiety?', 'label': 1}"
+  },
+  {
+    "id": 180,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does anything during pregnancy cause esophageal atresia?', 'question_2': 'Can eating any particular foods during pregnancy caused esophageal atresia in the unborn baby?', 'label': 1}"
+  },
+  {
+    "id": 181,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does anything during pregnancy cause esophageal atresia?', 'question_2': 'How soon can esophageal atresia be diagnosed in a fetus?', 'label': 0}"
+  },
+  {
+    "id": 182,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Does breastfeeding only on one side alter a woman's risk of breast cancer in the non-suckled breast? My son had a preference so I nursed on the left.\", 'question_2': 'Does breastfeeding actually reduce the incidence of brest cancer or is it just a myth?', 'label': 0}"
+  },
+  {
+    "id": 183,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Does breastfeeding only on one side alter a woman's risk of breast cancer in the non-suckled breast? My son had a preference so I nursed on the left.\", 'question_2': \"I've noticed a lump in my right breast for a few weeks now, my little one only sucks on the left one, could it mean I have a chnace of cancer in the right one?\", 'label': 1}"
+  },
+  {
+    "id": 184,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does cut on lip turn into white bump?', 'question_2': \"Can a cut on the lip turn white after a few days, it doesn't hurt anymore, is just there \", 'label': 1}"
+  },
+  {
+    "id": 185,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does cut on lip turn into white bump?', 'question_2': 'I have a white bump on my lip, could it be Herpes?', 'label': 0}"
+  },
+  {
+    "id": 186,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does flax seed oil, about 3 grams a day as prescribed by my opthamologist interact with ortho trip cyclen or other birth control pills?', 'question_2': 'Do BC pills have any interaction with flax seed oil?', 'label': 1}"
+  },
+  {
+    "id": 187,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does flax seed oil, about 3 grams a day as prescribed by my opthamologist interact with ortho trip cyclen or other birth control pills?', 'question_2': 'Which antibiotics interact with BC pills and reduce their efficacy?', 'label': 0}"
+  },
+  {
+    "id": 188,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Does 'open' reduction with intramedullary nailing of tibial shaft fracture causes muscle weakness and slow bone healing due to soft tissue damage?\", 'question_2': \"Is the soft tissue damage in  'open' reduction with intramedullary nailing of tibial shaft fracture severe enough to cause muscle weakness and slow bone healing. \", 'label': 1}"
+  },
+  {
+    "id": 189,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Does 'open' reduction with intramedullary nailing of tibial shaft fracture causes muscle weakness and slow bone healing due to soft tissue damage?\", 'question_2': 'Which is better for a tibial shaft fracture? An open or a closed reduction?', 'label': 0}"
+  },
+  {
+    "id": 190,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does stress causes hematospermia?', 'question_2': 'Can hematospermia cause infertility?', 'label': 0}"
+  },
+  {
+    "id": 191,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does stress causes hematospermia?', 'question_2': 'Is stress an important causative factor of hematospermia?', 'label': 1}"
+  },
+  {
+    "id": 192,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does the herb kalawalla (polypodium leucotamos) actually work for autoimmune disorders?', 'question_2': 'Are autoimmune disorders completely curable?', 'label': 0}"
+  },
+  {
+    "id": 193,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does the herb kalawalla (polypodium leucotamos) actually work for autoimmune disorders?', 'question_2': 'Has there been any reaserach that proves the usefulness of herb kalawalla (polypodium leucotamos) in autoimmune disorders?', 'label': 1}"
+  },
+  {
+    "id": 194,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does vitamin D come in shot form?', 'question_2': 'Can I take vitamin D shots instead of pills? It does come in injectable form, right?', 'label': 1}"
+  },
+  {
+    "id": 195,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Does vitamin D come in shot form?', 'question_2': 'I have been experiencing some back pain recently, do I need to start Vitamin D supplementation?', 'label': 0}"
+  },
+  {
+    "id": 196,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Ejection fraction of gb very low. Diet stripped down to lean meats, fruits, vegs. Reflux in throat that is constant yet varies in intensity. Related?', 'question_2': 'Are a low ejection fraction, gastric reflux and a diet of lean meats, fruits and veggies related in some way?', 'label': 1}"
+  },
+  {
+    "id": 197,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Ejection fraction of gb very low. Diet stripped down to lean meats, fruits, vegs. Reflux in throat that is constant yet varies in intensity. Related?', 'question_2': 'How can I overcome gastric reflux and a low GB Ejaction fraction? Do I need to see a doctor?', 'label': 0}"
+  },
+  {
+    "id": 198,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Female.Mom is 150cm and dad is 156cm.I was wondering if i can be at least 160-165cm tall?', 'question_2': 'Are there any medications I can take to increase my height?', 'label': 0}"
+  },
+  {
+    "id": 199,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Female.Mom is 150cm and dad is 156cm.I was wondering if i can be at least 160-165cm tall?', 'question_2': 'Can I be taller than my parents?', 'label': 1}"
+  },
+  {
+    "id": 200,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Got high level of hb & doctor advised me to repeat the fbc test in april2014 again.Now i got 17.6% hemoglobin level wht food u recommend, names plz?', 'question_2': 'I recently got tested and found out, that I have a HB of 17.6%, what foods woud you recommend for me?', 'label': 1}"
+  },
+  {
+    "id": 201,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Got high level of hb & doctor advised me to repeat the fbc test in april2014 again.Now i got 17.6% hemoglobin level wht food u recommend, names plz?', 'question_2': 'Is 17.6% Hb too high? Should I see a doctor?', 'label': 0}"
+  },
+  {
+    "id": 202,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Got period after 4mo and it lasted 11 days,which never happens.I've been experiencing dull uncomfortable on/off pain by my uterus.What could it be?\", 'question_2': 'I missed my period for 4 months and now have very heavy bleeding, is that normal?', 'label': 0}"
+  },
+  {
+    "id": 203,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Got period after 4mo and it lasted 11 days,which never happens.I've been experiencing dull uncomfortable on/off pain by my uterus.What could it be?\", 'question_2': \"I've missed my period for 4 months now and have some dull pain in lower abdominal region, any idea what's happening?\", 'label': 1}"
+  },
+  {
+    "id": 204,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Have an itchy rash after 4 days of biaxin (clarithromycin). Have taken this before and was fine. Should i continue it?', 'question_2': 'I think I might have developed an allergic reaction to biaxin (clarithromycin), should I stop taking it?', 'label': 1}"
+  },
+  {
+    "id": 205,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Have an itchy rash after 4 days of biaxin (clarithromycin). Have taken this before and was fine. Should i continue it?', 'question_2': 'What are the uses of Clarithromycin?', 'label': 0}"
+  },
+  {
+    "id": 206,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Have had hard cysts on my scalp for quite very long now. They grew from 1 to about 8 to 9 now. Out of which 3 have grown a little large. They are painless but is uncomfortable while brushing my hair. Although that is not my main concern. Have been treated', 'question_2': 'I feel like I have a cyst in my head. Could it be cancer?', 'label': 0}"
+  },
+  {
+    "id": 207,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Have had hard cysts on my scalp for quite very long now. They grew from 1 to about 8 to 9 now. Out of which 3 have grown a little large. They are painless but is uncomfortable while brushing my hair. Although that is not my main concern. Have been treated', 'question_2': 'I have a few small to large hard cysts on my scalp for a year now, they do not cause pain but are a bit uncomfortable, do I need to get them removed?', 'label': 1}"
+  },
+  {
+    "id": 208,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Havent had my period sn a year I was using herion and I had gotten myself help now I wondering when will I start my period?', 'question_2': \"I haven't had my period in a year, what's happening? I know for a fact, I am not pregnant. \", 'label': 0}"
+  },
+  {
+    "id": 209,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Havent had my period sn a year I was using herion and I had gotten myself help now I wondering when will I start my period?', 'question_2': \"I was a drug addict, but now undergoing treatment. My issue is that I haven't got a period in almost a year. Could it be due to the drugs?\", 'label': 1}"
+  },
+  {
+    "id": 210,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Have pain up and down left leg and left foot. I've been keeping it elevated all day. I hope its not a blood clot. I also took three Bayer aspirins.?\", 'question_2': 'I was diagnosed with a blood clot in the leg recently... What precautions should I be taking for the same? And how can I prevent it in the future?', 'label': 0}"
+  },
+  {
+    "id": 211,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Have pain up and down left leg and left foot. I've been keeping it elevated all day. I hope its not a blood clot. I also took three Bayer aspirins.?\", 'question_2': 'What does a blood clot in the leg present as. Should I be taking some aspirin already if I have leg pain?', 'label': 1}"
+  },
+  {
+    "id": 212,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Having a blood test for neurological reasons, can it detect pregnancy?', 'question_2': 'Can pregnancy be detected by a routine blood exam or is there a more specific blood test for it?', 'label': 1}"
+  },
+  {
+    "id": 213,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Having a blood test for neurological reasons, can it detect pregnancy?', 'question_2': 'How can I check at home if I am pregnant or not?', 'label': 0}"
+  },
+  {
+    "id": 214,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Hello I am using neutrogena from 15 days ..Acne is not leaving what should I do?', 'question_2': 'Is Aloe vera beneficial for acne?', 'label': 0}"
+  },
+  {
+    "id": 215,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Hello I am using neutrogena from 15 days ..Acne is not leaving what should I do?', 'question_2': 'Is neutrogena actually helpful for acne?', 'label': 1}"
+  },
+  {
+    "id": 216,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Hello I have back spasms that flare up every now and then. I've done heat and ice rotate. Tried naproxen looked at my diet and take vitamins?\", 'question_2': 'I have been having intense back spasms and none of the basic measures are helping. What should I do?', 'label': 1}"
+  },
+  {
+    "id": 217,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Hello I have back spasms that flare up every now and then. I've done heat and ice rotate. Tried naproxen looked at my diet and take vitamins?\", 'question_2': 'I have been having intense back spasms. Could it be a herniated disc?', 'label': 0}"
+  },
+  {
+    "id": 218,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Hey so I just had strep throat and should I wash all my sheets like are they contagious to my family if they use the same blanket I used when I was sick.', 'question_2': 'Does a strep throat bacteria linger in your towels, bedding etc and can they infect other people around you?', 'label': 1}"
+  },
+  {
+    "id": 219,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Hey so I just had strep throat and should I wash all my sheets like are they contagious to my family if they use the same blanket I used when I was sick.', 'question_2': 'How is Strep throat diagnosed? Do I need to see a doctor for it?', 'label': 0}"
+  },
+  {
+    "id": 220,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Hi dr I am 33 of age  mamarried have 3 kids my height is 173 CM my weight is 100 pounds. My normal wweight according to age must be 75 how to get it .', 'question_2': 'How to loose weight fast after child birth?', 'label': 0}"
+  },
+  {
+    "id": 221,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Hi dr I am 33 of age  mamarried have 3 kids my height is 173 CM my weight is 100 pounds. My normal wweight according to age must be 75 how to get it .', 'question_2': 'What is the ideal weight for a 33 year old woman?', 'label': 1}"
+  },
+  {
+    "id": 222,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How accurate are the diabetic blood tests that test your 3 month blood sugars?', 'question_2': 'Is HBA1c a very accurate test?', 'label': 1}"
+  },
+  {
+    "id": 223,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How accurate are the diabetic blood tests that test your 3 month blood sugars?', 'question_2': 'What all tests do you need if you suspect you have diabetes?', 'label': 0}"
+  },
+  {
+    "id": 224,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How can a person know if they have chronic fatigue syndrome?', 'question_2': 'What are the symptyoms of A chronic fatigue syndrome?', 'label': 1}"
+  },
+  {
+    "id": 225,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How can a person know if they have chronic fatigue syndrome?', 'question_2': 'What is the treatment of chronic fatigue syndrome?', 'label': 0}"
+  },
+  {
+    "id": 226,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How can a pregnant woman on bedrest avoid atrophy and blood clots?', 'question_2': 'I have been advised complete bed rest by my Obgyn, I am 23 weeks pregnant. How can I prevent atrophy and blood clots?', 'label': 1}"
+  },
+  {
+    "id": 227,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How can a pregnant woman on bedrest avoid atrophy and blood clots?', 'question_2': 'Is it common for a pregnant woman on bedrest to have atrophy and blood clots, does everyone get them?', 'label': 0}"
+  },
+  {
+    "id": 228,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"How can I get myself to have normal daily bowel movements when i'm constipated and haven't had a normal bm in almost a month?\", 'question_2': 'Is constipation bad? I mean can it damage other body parts or cause any long term harm to me?', 'label': 0}"
+  },
+  {
+    "id": 229,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"How can I get myself to have normal daily bowel movements when i'm constipated and haven't had a normal bm in almost a month?\", 'question_2': \"I've been struggling with constipation for almost a month now, can you help with a treatment plan for the same? It is quite bothersome, honestly ;(\", 'label': 1}"
+  },
+  {
+    "id": 230,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How can I get rid of ths pain in my leg?', 'question_2': 'Is pain in the leg a sign of a blood clot?', 'label': 0}"
+  },
+  {
+    "id": 231,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How can I get rid of ths pain in my leg?', 'question_2': 'I started having this random pain in my leg, what should I do?', 'label': 1}"
+  },
+  {
+    "id": 232,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How can  you heal chronic knee bursitis?', 'question_2': 'How is chronic knee bursitis diagnosed? Is MRI always needed?', 'label': 0}"
+  },
+  {
+    "id": 233,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How can  you heal chronic knee bursitis?', 'question_2': 'What are the treatment options available for chronic knee bursitis?', 'label': 1}"
+  },
+  {
+    "id": 234,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How common is it for somebody to get cubital tunnel syndrome?', 'question_2': 'How can you treat a cubital tunnel syndrome?', 'label': 0}"
+  },
+  {
+    "id": 235,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How common is it for somebody to get cubital tunnel syndrome?', 'question_2': 'Is cubital tunnel syndrome very common in young females?', 'label': 1}"
+  },
+  {
+    "id": 236,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How does a doughnut get broken down in the digestive system if it has essentially no nutrients?', 'question_2': 'Can you walk me through the process of digestion of a doughnut in the human body?', 'label': 1}"
+  },
+  {
+    "id": 237,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How does a doughnut get broken down in the digestive system if it has essentially no nutrients?', 'question_2': 'Do doughnuts have any nutrient value or are they pure junk?', 'label': 0}"
+  },
+  {
+    "id": 238,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How do u know the days u ovulate if your period changes every month and how do I increase my chances of becomming pregnant?', 'question_2': \"How can one track one's ovulation with irregular periods?\", 'label': 1}"
+  },
+  {
+    "id": 239,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How do u know the days u ovulate if your period changes every month and how do I increase my chances of becomming pregnant?', 'question_2': 'How do I increase my chnaces of getting pregnant?', 'label': 0}"
+  },
+  {
+    "id": 240,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"How effective are punctal plugs for treating dry eyes after lasik? I am close to 1 year post op and artficial tears aren't helping.\", 'question_2': 'Do punctal plugs have an increased benefit over artificial tears for treating dry eyes after Lasik?', 'label': 1}"
+  },
+  {
+    "id": 241,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"How effective are punctal plugs for treating dry eyes after lasik? I am close to 1 year post op and artficial tears aren't helping.\", 'question_2': 'What are the complications of the Lasik procedure?', 'label': 0}"
+  },
+  {
+    "id": 242,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How long would a person with cancer live?', 'question_2': 'Is Cancer curable?', 'label': 0}"
+  },
+  {
+    "id": 243,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How long would a person with cancer live?', 'question_2': 'What is the average life span of a person after a diagnosis of cancer?', 'label': 1}"
+  },
+  {
+    "id": 244,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How many molds of my teeth would the ortodontist get before I receive braces?', 'question_2': 'How does one decide if one needs braces or not? Should everyone just get them?', 'label': 0}"
+  },
+  {
+    "id": 245,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'How many molds of my teeth would the ortodontist get before I receive braces?', 'question_2': 'Will the dentist take many moulds of the teeth before I actually get the braces? I hate getting moulds done...', 'label': 1}"
+  },
+  {
+    "id": 246,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"HSV 1+2 Serum test resut- 1.77 & HSV Type 1+2 PCR DNA result NegativeH. Can't understand the difference between two results.\", 'question_2': 'How is HSV tested for, if an infection is suspected?', 'label': 0}"
+  },
+  {
+    "id": 247,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"HSV 1+2 Serum test resut- 1.77 & HSV Type 1+2 PCR DNA result NegativeH. Can't understand the difference between two results.\", 'question_2': 'HSV 1+2 Serum test resut- 1.77 & HSV Type 1+2 PCR DNA result Negative, do these two values mean the same thing?', 'label': 1}"
+  },
+  {
+    "id": 248,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Hymenal ring remnant... what is it and how can you fix it?', 'question_2': 'Can a hymen be repaired once ruptured to make it look like one is still a virgin?', 'label': 0}"
+  },
+  {
+    "id": 249,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Hymenal ring remnant... what is it and how can you fix it?', 'question_2': 'Is there a way to repair a hymenal ring remnant?', 'label': 1}"
+  },
+  {
+    "id": 250,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Hysterosalpingography, can you tell me about this?', 'question_2': 'I have a procedure scheduled to check my tubes. HSG something.. Hysterosalpingography maybe. Can you tell me more about the procedure?', 'label': 1}"
+  },
+  {
+    "id": 251,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Hysterosalpingography, can you tell me about this?', 'question_2': 'I have been trying to have kids for 1 year now but nothing is happening. Should I get some tests done? I have heard of HSG, is it any good?', 'label': 0}"
+  },
+  {
+    "id": 252,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I am 24 years and breastfeeding my 9 months daughter Can I make mammogramas as last result 2 years ago was fibro cysts in left breast Should I worry?', 'question_2': 'Can breast feeding worsen fibrocystic changes in the breast?', 'label': 0}"
+  },
+  {
+    "id": 253,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I am 24 years and breastfeeding my 9 months daughter Can I make mammogramas as last result 2 years ago was fibro cysts in left breast Should I worry?', 'question_2': 'I am breatsfeeding my daughter, is it safe to take a mammogram for  F/u on fibrocystic changes in my left breast?', 'label': 1}"
+  },
+  {
+    "id": 254,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I am 35 weeks and 6 days pregnant and have been leaking a lot of clear fluid from my breast and also getting bad tightening pains in my belly?', 'question_2': 'I am almost 36 weeks pregnant and I have noticed a lot of clear fluid from my breast and lower abdominal pains. Am I going into labor?', 'label': 1}"
+  },
+  {
+    "id": 255,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I am 35 weeks and 6 days pregnant and have been leaking a lot of clear fluid from my breast and also getting bad tightening pains in my belly?', 'question_2': 'I am almost 36 weeks pregnant, do I need another Ultrasound?', 'label': 0}"
+  },
+  {
+    "id": 256,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I am 44 and my breast and nipples are tender what could it be?', 'question_2': 'Can one expect menopause at the age of 44?', 'label': 0}"
+  },
+  {
+    "id": 257,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I am 44 and my breast and nipples are tender what could it be?', 'question_2': \"I am 44, experiencing some breast and nipple tenderness since a week, haven't had my period in a while, could I be pregnant?\", 'label': 1}"
+  },
+  {
+    "id": 258,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I am noticing little red bumps on the skin near my labia?', 'question_2': 'The skin near by labia, seems a bit swollen, does that mean I have an STD?', 'label': 0}"
+  },
+  {
+    "id": 259,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I am noticing little red bumps on the skin near my labia?', 'question_2': \"What can cause small red bumps near one's labia?\", 'label': 1}"
+  },
+  {
+    "id": 260,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I am on penicillin for about a month now, a week ago I started seeing my period but by the afternoon it stopped. Can penicillin delay periods?', 'question_2': 'Can Penicillin interfere with my birth control pill?', 'label': 0}"
+  },
+  {
+    "id": 261,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I am on penicillin for about a month now, a week ago I started seeing my period but by the afternoon it stopped. Can penicillin delay periods?', 'question_2': 'Can penicillin interfere with my period and cause an almost non existant one?', 'label': 1}"
+  },
+  {
+    "id": 262,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I fast 16 hours eat 8. But for 8 hours I eat three meals. So should I keep my meals together so I don't start fasting or can they be spread out  ?\", 'question_2': 'Is it bad if a diabetic has an erractic meal scheule, say fasting for 16 hours and then eating everything in the rest of the 8 hours? ', 'label': 0}"
+  },
+  {
+    "id": 263,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I fast 16 hours eat 8. But for 8 hours I eat three meals. So should I keep my meals together so I don't start fasting or can they be spread out  ?\", 'question_2': 'Is it bad to fast for 16 hours and then eat three meals within 8 hours?', 'label': 1}"
+  },
+  {
+    "id": 264,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'If global temperatures increase, will malaria spread to other areas?', 'question_2': 'I am traveling to Asia. Do I need to take malaria prophylaxis?', 'label': 0}"
+  },
+  {
+    "id": 265,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'If global temperatures increase, will malaria spread to other areas?', 'question_2': 'Is malaria more common in hotter areas?', 'label': 1}"
+  },
+  {
+    "id": 266,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"If I don't have the egg white cervical musus am I still ovualating?\", 'question_2': 'Is it imperative that one has egg white cervical mucous while ovulating?', 'label': 1}"
+  },
+  {
+    "id": 267,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"If I don't have the egg white cervical musus am I still ovualating?\", 'question_2': 'What are the signs of ovulation?', 'label': 0}"
+  },
+  {
+    "id": 268,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'If I use 4 tylenol (acetaminophen) 3 and 0.50mg Xanax would it be just as dangerous to use lsd and mdma a few hours later as it would be only mixing lsd and mdma? Ty', 'question_2': 'Can one take Tylenol, Xanax, LSD and MDMA within a gap of a few hours? ', 'label': 1}"
+  },
+  {
+    "id": 269,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'If I use 4 tylenol (acetaminophen) 3 and 0.50mg Xanax would it be just as dangerous to use lsd and mdma a few hours later as it would be only mixing lsd and mdma? Ty', 'question_2': 'Is it dangerous mixing various kinds of drugs and alcohols?', 'label': 0}"
+  },
+  {
+    "id": 270,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'If the mass I have between my ribs is cancerous would it make anything on a CBC abnormal and at about what stage?', 'question_2': 'I have a mass in between my ribs, I am worried it could be cancer. If it is, will it show up on a CBC?', 'label': 1}"
+  },
+  {
+    "id": 271,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'If the mass I have between my ribs is cancerous would it make anything on a CBC abnormal and at about what stage?', 'question_2': 'Is it possible to delevop cancer in between the ribs?', 'label': 0}"
+  },
+  {
+    "id": 272,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'If you felt a mass in the breast for over 4 yrs now should I be worried?', 'question_2': 'Are all breast masses cancerous?', 'label': 0}"
+  },
+  {
+    "id": 273,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'If you felt a mass in the breast for over 4 yrs now should I be worried?', 'question_2': \"I am 40, and I've had a breast lump in my right breast for about 4 years now. Could it be cancer?\", 'label': 1}"
+  },
+  {
+    "id": 274,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'If your baby has already dropped does it automaticly mean your close to having the baby?', 'question_2': 'Is labor close once the baby drops?', 'label': 1}"
+  },
+  {
+    "id": 275,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'If your baby has already dropped does it automaticly mean your close to having the baby?', 'question_2': 'What are the usual signs of labor?', 'label': 0}"
+  },
+  {
+    "id": 276,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I got electrocuted i was replacing a wire on my car and i accidentally touched it wth a screwdriver and got shocked i felt it go up my armswillibe ok?', 'question_2': 'I just got a small electric shock in my arm! I am freaking out a bit. Should I see a doctor?', 'label': 1}"
+  },
+  {
+    "id": 277,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I got electrocuted i was replacing a wire on my car and i accidentally touched it wth a screwdriver and got shocked i felt it go up my armswillibe ok?', 'question_2': 'What level of electric shock can prove fatal for the human body?', 'label': 0}"
+  },
+  {
+    "id": 278,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I had 2 chest x rays done 2 different times with portable mechine I seen the image but did not see the ribs just lungs is that possible.', 'question_2': 'Can a rib fracture be diagnosed on a chest X-ray?', 'label': 0}"
+  },
+  {
+    "id": 279,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I had 2 chest x rays done 2 different times with portable mechine I seen the image but did not see the ribs just lungs is that possible.', 'question_2': 'My chest X-rays keep showing only my lungs but not my ribs! How is that possible?', 'label': 1}"
+  },
+  {
+    "id": 280,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I had implanon removed and now have Evelyn for the combined pill. Had a few months normal but now bleed when wipe & shouldn't be. Why? See a doc?\", 'question_2': 'Can hormonal contracceptives cause irergular bleeding? And spotting? ', 'label': 1}"
+  },
+  {
+    "id": 281,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I had implanon removed and now have Evelyn for the combined pill. Had a few months normal but now bleed when wipe & shouldn't be. Why? See a doc?\", 'question_2': 'I stopped taking my birth control 6 months ago but still my period is irregular and spotting keeps happening on and off. What do you think could be the issue here?', 'label': 0}"
+  },
+  {
+    "id": 282,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I had medial epicondylar release/ ulnar nerve decompression 5/9/14. When I woke up from it I had a sore throat still have a sore throat? I'mconcerned?\", 'question_2': 'How long is the recovery period for medial epicondylar release/ ulnar nerve decompression surgery?', 'label': 0}"
+  },
+  {
+    "id": 283,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I had medial epicondylar release/ ulnar nerve decompression 5/9/14. When I woke up from it I had a sore throat still have a sore throat? I'mconcerned?\", 'question_2': 'I have had this constant sore throat since my surgery a couple of years back, what could be the cause?', 'label': 1}"
+  },
+  {
+    "id": 284,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I had my meniscus repaired last week I'm not supposed to bear weight on this leg. I lost my balance and caught my self using this leg briefly,am I ok?\", 'question_2': 'For how long after meniscal surgery should you avoid putting weight on the injured leg?', 'label': 1}"
+  },
+  {
+    "id": 285,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I had my meniscus repaired last week I'm not supposed to bear weight on this leg. I lost my balance and caught my self using this leg briefly,am I ok?\", 'question_2': 'What options for treatment do I have, if I recently found out, I had a meniscal tear?', 'label': 0}"
+  },
+  {
+    "id": 286,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I had unprotected sex 2 weeks ago, I started getting a brown discharge, but I havent started yet. What can it mean? I have irregular periods btw.', 'question_2': 'Does a brown vaginal discharge mean I am pregnant?', 'label': 1}"
+  },
+  {
+    "id": 287,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I had unprotected sex 2 weeks ago, I started getting a brown discharge, but I havent started yet. What can it mean? I have irregular periods btw.', 'question_2': 'What are the sympyoms of a pregnancy? I have irregular periods, how do I track my ovulation?', 'label': 0}"
+  },
+  {
+    "id": 288,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a black scar in my eye that I can see when I look at something that is a light color. Its been there for 2 months. Will it go away on its own?', 'question_2': \"I have noticed some black scarring in my eye? What could it be? And will it go away on it's own?\", 'label': 1}"
+  },
+  {
+    "id": 289,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a black scar in my eye that I can see when I look at something that is a light color. Its been there for 2 months. Will it go away on its own?', 'question_2': 'I noticed some redness in my eye today, could it be the start of a pink eye?', 'label': 0}"
+  },
+  {
+    "id": 290,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a bruise circling a insect bite,is this common?', 'question_2': 'How to differentiate a simple bug bite from a spider bite?', 'label': 0}"
+  },
+  {
+    "id": 291,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a bruise circling a insect bite,is this common?', 'question_2': 'I got a bug bite, now I notice a bruise around it, is that normal?', 'label': 1}"
+  },
+  {
+    "id": 292,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a bug bite and it keeps getting worse. What do you recommend?', 'question_2': \"How do I know if it's a simple bug bite or a spider bite?\", 'label': 0}"
+  },
+  {
+    "id": 293,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a bug bite and it keeps getting worse. What do you recommend?', 'question_2': 'What can help with a bug bite?', 'label': 1}"
+  },
+  {
+    "id": 294,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a burning sensation on the top part of my breast after 2 days of having breast augmentation, is this normal?', 'question_2': 'What are the long term side effects of breast augmentation ', 'label': 0}"
+  },
+  {
+    "id": 295,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a burning sensation on the top part of my breast after 2 days of having breast augmentation, is this normal?', 'question_2': 'What symptoms can one expect in the recovery phase after a breast augmentation?', 'label': 1}"
+  },
+  {
+    "id": 296,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a full thickness tear/rupture of the flexor hallucis tendon after bunion surgery 3 mos ago.  It is retracted 2.5 cm. and I cannot bend big toe downward.  What are long term possible problems without ability of my big toe to push downward, to provid', 'question_2': 'What are the complications of a bunion surgery?', 'label': 0}"
+  },
+  {
+    "id": 297,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a full thickness tear/rupture of the flexor hallucis tendon after bunion surgery 3 mos ago.  It is retracted 2.5 cm. and I cannot bend big toe downward.  What are long term possible problems without ability of my big toe to push downward, to provid', 'question_2': 'What are the long term complications of a full thickness tear/rupture of the flexor hallucis tendon?', 'label': 1}"
+  },
+  {
+    "id": 298,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a lump on the back of my head. Its above the hairline in the middle. Its hard and unmovable. It does not pain. Should I be cocerned?', 'question_2': 'I have a lump on my head. Could it be cancer?', 'label': 0}"
+  },
+  {
+    "id": 299,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a lump on the back of my head. Its above the hairline in the middle. Its hard and unmovable. It does not pain. Should I be cocerned?', 'question_2': \"What would a hard, fixed, midline bump in the head that's been there for a few weeks mean?\", 'label': 1}"
+  },
+  {
+    "id": 300,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I have a painful sore inside my nose, it is red and rough. My nose is very dry too. What is it and how do I treat it? It won't go away and it hurts.\", 'question_2': \"I have a red, rough sore inside my nose for 3 days now, and my nose is quite dry too! What could this be? It's quite painful actually, so any help will be appreciated \", 'label': 1}"
+  },
+  {
+    "id": 301,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I have a painful sore inside my nose, it is red and rough. My nose is very dry too. What is it and how do I treat it? It won't go away and it hurts.\", 'question_2': 'My nose is exceptionally dry, could it be causing the nose bleeds?', 'label': 0}"
+  },
+  {
+    "id": 302,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a possible scaphoid wrist fracture. How can I tell without going to the hospital?', 'question_2': 'Does a scaphoid wrist fracture always need surgery?', 'label': 0}"
+  },
+  {
+    "id": 303,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a possible scaphoid wrist fracture. How can I tell without going to the hospital?', 'question_2': 'What are the symptoms of a scaphoid wrist fracture?', 'label': 1}"
+  },
+  {
+    "id": 304,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have arthritis in my knees and lower back. Normally when I get out of bed they are stiff. My hips achey and stiff are if I lay on my back at night?', 'question_2': 'How can I manage stiffness in my knees, lower back etc. I do have arthritis', 'label': 1}"
+  },
+  {
+    "id": 305,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have arthritis in my knees and lower back. Normally when I get out of bed they are stiff. My hips achey and stiff are if I lay on my back at night?', 'question_2': 'What are the signs and symptoms of arthritis?', 'label': 0}"
+  },
+  {
+    "id": 306,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a warm & irritated uretha and clitoris lately I have to urine a lot. I think I have a UTI or a yeast infection. Can you cure your own UTI?', 'question_2': 'How can I differentiate between a STD and a UTI?', 'label': 0}"
+  },
+  {
+    "id": 307,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have a warm & irritated uretha and clitoris lately I have to urine a lot. I think I have a UTI or a yeast infection. Can you cure your own UTI?', 'question_2': 'What are the ways to manage a UTI at home?', 'label': 1}"
+  },
+  {
+    "id": 308,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have been eating 1200-1300 cal. (most days) and exercising 5x/wk.  I eat more on weekends but maintain my weight. But this week I gained 2.5 lbs!  I have been stressed and constipated.  Is that why?', 'question_2': 'Can stress and constipation cause weight gain, inspite of healthy eating and exercising?', 'label': 1}"
+  },
+  {
+    "id": 309,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have been eating 1200-1300 cal. (most days) and exercising 5x/wk.  I eat more on weekends but maintain my weight. But this week I gained 2.5 lbs!  I have been stressed and constipated.  Is that why?', 'question_2': 'What are some ways to help acheive desired weight control?', 'label': 0}"
+  },
+  {
+    "id": 310,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I have been experiencing abdominal pain, diarrhea after meals, fatigue and occasionally bloody stool. Could it be Crohn's disease?\", 'question_2': \"Is Crohn's disease completely curable or just manageable?\", 'label': 0}"
+  },
+  {
+    "id": 311,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I have been experiencing abdominal pain, diarrhea after meals, fatigue and occasionally bloody stool. Could it be Crohn's disease?\", 'question_2': \"What are the symptoms of Crohn's disease? I feel I may be developing it :(\", 'label': 1}"
+  },
+  {
+    "id": 312,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have been taking my birthcontrol Amethia for 3 months but wednesday I took it two hours larer then I would usually. Can I still ingage in sex?', 'question_2': 'If on some days, I take my BC pills a few hours late, is that alright?', 'label': 1}"
+  },
+  {
+    "id": 313,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have been taking my birthcontrol Amethia for 3 months but wednesday I took it two hours larer then I would usually. Can I still ingage in sex?', 'question_2': 'I missed my pills for 2 days in a row... Can I get pregnant because of this?', 'label': 0}"
+  },
+  {
+    "id": 314,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I have l5-s1 slight bulging disc. One doc told me that I should quit squash for good and another doc said I can play again within 3 months. I'm 28?\", 'question_2': 'Does l5-s1 slight bulging disc require complete bed rest for life?', 'label': 0}"
+  },
+  {
+    "id": 315,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I have l5-s1 slight bulging disc. One doc told me that I should quit squash for good and another doc said I can play again within 3 months. I'm 28?\", 'question_2': 'For how long should I avoid intense workouts if I have recently been diagnosed with l5-s1 slight bulging disc?', 'label': 1}"
+  },
+  {
+    "id": 316,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have membranous nephropathy and I see a nephrologist. Can the disease ever go away or am I most certain to eventually be on dialysis someday. Thanks?', 'question_2': 'Is a diabetic nephropathy reversible?', 'label': 0}"
+  },
+  {
+    "id": 317,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have membranous nephropathy and I see a nephrologist. Can the disease ever go away or am I most certain to eventually be on dialysis someday. Thanks?', 'question_2': 'What is the prognosis for membranous nephropathy?', 'label': 1}"
+  },
+  {
+    "id": 318,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I have  microalbumin urine 343.2 ug/ml ,microalb/creat Ratio ,random urine 402.3 mg/g creat, no DM,no HT,is this serious ? What 's to do next?\", 'question_2': 'What can cause loss of proteins in urine?', 'label': 0}"
+  },
+  {
+    "id": 319,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I have  microalbumin urine 343.2 ug/ml ,microalb/creat Ratio ,random urine 402.3 mg/g creat, no DM,no HT,is this serious ? What 's to do next?\", 'question_2': 'What does microalbumin urine 343.2 ug/ml ,microalb/creat Ratio ,random urine 402.3 mg/g creat in urine mean? Is this bad? Am I going to die?', 'label': 1}"
+  },
+  {
+    "id": 320,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have pain in lower right jawline, and also feel swelling under it. I must also tell you m on provisional diagnosis of Bechet disease?', 'question_2': \"Can Bechet's disease have pain and swelling under the jawline too?\", 'label': 1}"
+  },
+  {
+    "id": 321,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have pain in lower right jawline, and also feel swelling under it. I must also tell you m on provisional diagnosis of Bechet disease?', 'question_2': \"What is the prognosis for Bechet's disease? Does it worsen with age?\", 'label': 0}"
+  },
+  {
+    "id": 322,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have these painful sores on my stomach, and they hurt so bad. I think they may be boils or ingrown hairs. How do I treat these?', 'question_2': 'I often get these painful sores on my legs, stomach, underarms. Are these boils or simply ingrown hair? Can you suggest me some measures for the sores?', 'label': 1}"
+  },
+  {
+    "id": 323,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have these painful sores on my stomach, and they hurt so bad. I think they may be boils or ingrown hairs. How do I treat these?', 'question_2': 'Why do I keep getting these ingrown hair infections? Can you please explain the mechanism behind it?', 'label': 0}"
+  },
+  {
+    "id": 324,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have TMJ em from india i want to ask is it is curable?', 'question_2': 'What are the long term complications of TMJ pain?', 'label': 0}"
+  },
+  {
+    "id": 325,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I have TMJ em from india i want to ask is it is curable?', 'question_2': 'What are the treatment options available for TMJ?', 'label': 1}"
+  },
+  {
+    "id": 326,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I know there are alternatives for penicillin, but why dos we not use the others? Are there problems with them, or? (it's for a school projekt)\", 'question_2': 'What additional benefit does Penicilln offer as compared to other drugs in the same category?', 'label': 1}"
+  },
+  {
+    "id": 327,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I know there are alternatives for penicillin, but why dos we not use the others? Are there problems with them, or? (it's for a school projekt)\", 'question_2': 'What does penicillin sensitivity present with?', 'label': 0}"
+  },
+  {
+    "id": 328,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I'm 33 smoker stomach inflammation gastritis I had an abortion 11 yrs ago, I can't get pregnant after 10 yrs why??confused\", 'question_2': 'I am a smoker, and have some inflammation gastritis, should I quit smoking or simply reducing it will work?', 'label': 0}"
+  },
+  {
+    "id": 329,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I'm 33 smoker stomach inflammation gastritis I had an abortion 11 yrs ago, I can't get pregnant after 10 yrs why??confused\", 'question_2': 'Is it possible to conceive if one had an abortion 10 years back?', 'label': 1}"
+  },
+  {
+    "id": 330,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I'm due for my birth control shot on the 24 but I've been having uterus pain on the right side of my uterus I'm not sure what it can be?\", 'question_2': 'After how long of stopping the birth control shots can one get pregnant?', 'label': 0}"
+  },
+  {
+    "id": 331,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I'm due for my birth control shot on the 24 but I've been having uterus pain on the right side of my uterus I'm not sure what it can be?\", 'question_2': 'I am having this right sided pain for a few days now, but I am also due for my birth control shot, could it be because of that?', 'label': 1}"
+  },
+  {
+    "id": 332,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I messed up my birth control and started a new pack. When I took the first week, I bleed for 3 days. Now I am confused when my period will come again.', 'question_2': 'I confused the dates of my pill pack, and now I bled for 3 days in between. When should I expect my period now?', 'label': 1}"
+  },
+  {
+    "id": 333,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I messed up my birth control and started a new pack. When I took the first week, I bleed for 3 days. Now I am confused when my period will come again.', 'question_2': 'I missed my pills for 2 days in a row... Can I get pregnant because of this?', 'label': 0}"
+  },
+  {
+    "id": 334,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I'm really scared of needles. I'm getting my blood drawn in a few months for the first time. Could they do something so it won't hurt?\", 'question_2': 'I have a small bruise at the site from where blood was drawn this morning. is that normal?', 'label': 0}"
+  },
+  {
+    "id": 335,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I'm really scared of needles. I'm getting my blood drawn in a few months for the first time. Could they do something so it won't hurt?\", 'question_2': \"Is there some form of local anaesthesia that can be used to numb the skin before drawing blood? I'm just too scared of needles.\", 'label': 1}"
+  },
+  {
+    "id": 336,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I'm wondering what is the best birth control?\", 'question_2': 'Can birth control pills and emergency pills be taken together?', 'label': 0}"
+  },
+  {
+    "id": 337,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I'm wondering what is the best birth control?\", 'question_2': 'How do I decide which is the best birth control for me?', 'label': 1}"
+  },
+  {
+    "id": 338,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'In my blood tests, I have high levels of trigliceridos(234 mg/dl), got (ast )(37.4ui/l), gpt (alt)(59.3ui/l), gamma-gt (52.3ui/l). Are these levels bad?', 'question_2': 'Are the following blood levels of trigliceridos(234 mg/dl), got (ast )(37.4ui/l), gpt (alt)(59.3ui/l), gamma-gt (52.3ui/l) normal or should I be worried?', 'label': 1}"
+  },
+  {
+    "id": 339,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'In my blood tests, I have high levels of trigliceridos(234 mg/dl), got (ast )(37.4ui/l), gpt (alt)(59.3ui/l), gamma-gt (52.3ui/l). Are these levels bad?', 'question_2': 'At what blood level of triglycerides would you need to start medication?', 'label': 0}"
+  },
+  {
+    "id": 340,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is it normal. For your your gums to swell when your on your period?', 'question_2': 'Does any gum swelling happen during a period?', 'label': 1}"
+  },
+  {
+    "id": 341,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is it normal. For your your gums to swell when your on your period?', 'question_2': \"I've been having some swelling and bleeding from my gums. What could be going on?\", 'label': 0}"
+  },
+  {
+    "id": 342,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is it normal to have a low sex drive after having three c sections?', 'question_2': \"Does a woman's libido reduce after 3 C-sections?\", 'label': 1}"
+  },
+  {
+    "id": 343,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is it normal to have a low sex drive after having three c sections?', 'question_2': 'Will my 4th will also be a C-section if my previous 3 have been cesareans? ', 'label': 0}"
+  },
+  {
+    "id": 344,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is it possible for a person to survive metastatic liver cancer?', 'question_2': 'How is metastatic liver cancer diagnosed? What is the gold standard test?', 'label': 0}"
+  },
+  {
+    "id": 345,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is it possible for a person to survive metastatic liver cancer?', 'question_2': 'What is the prognosis of a metastatic liver cancer?', 'label': 1}"
+  },
+  {
+    "id": 346,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is it possible to have herpes and only have outbreaks in the anal canal and underneath the tongue but not on the mouth or vagina?', 'question_2': 'Should one see a local doctor for every herpes breakout? And will the same medication help with all sites?', 'label': 0}"
+  },
+  {
+    "id": 347,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is it possible to have herpes and only have outbreaks in the anal canal and underneath the tongue but not on the mouth or vagina?', 'question_2': 'Where all can one experience Herpes breakouts?', 'label': 1}"
+  },
+  {
+    "id": 348,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is it safe to get hysterectomy done before angioplasty?', 'question_2': 'Are hysterectomy and angioplasty dangerous if had one after the other?', 'label': 1}"
+  },
+  {
+    "id": 349,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is it safe to get hysterectomy done before angioplasty?', 'question_2': 'I just got my hysterectomy done 6 months back and now my doctor advised me to get an angioplasty done for a chest pain! I am just 35, do I really need it?', 'label': 0}"
+  },
+  {
+    "id": 350,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is it safe to take a probiotic while breastfeeding?', 'question_2': 'Are probiotics helpful in diarrhea?', 'label': 0}"
+  },
+  {
+    "id": 351,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is it safe to take a probiotic while breastfeeding?', 'question_2': 'I have some diarrhea but I am breatsfeeding my 6 month old, so I want to avoid any antibiotics, but are probiotics safe?', 'label': 1}"
+  },
+  {
+    "id": 352,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I started belching and it smelled and taste like rotten eggs with symptoms of diarrhea watery vomiting what look like red blood and coffee grounds', 'question_2': \"I am a 26 year old non smoker, non alcohlic and I've been belching, vomiting, have diarrhea and I think I noticed some blood in my vomitus. What's happening to me? Should I be worried?\", 'label': 1}"
+  },
+  {
+    "id": 353,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I started belching and it smelled and taste like rotten eggs with symptoms of diarrhea watery vomiting what look like red blood and coffee grounds', 'question_2': 'What are the possible causes of blood in vomit?', 'label': 0}"
+  },
+  {
+    "id": 354,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I stepped on a rock that injured the outside of my foot.  17 days later, swelling and bruising down. Discomfort still. Will walking hurt the healing?', 'question_2': 'I fractured my foot and it is now in a cast? How long will I have ro wear one?', 'label': 0}"
+  },
+  {
+    "id": 355,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I stepped on a rock that injured the outside of my foot.  17 days later, swelling and bruising down. Discomfort still. Will walking hurt the healing?', 'question_2': \"It's been almost 2 and half weeks since I bumped into a rock and injured my foot, though the swelling is down bit it still hurts, is it a fracture, am I okay to walk or should I avoid weight bearing?\", 'label': 1}"
+  },
+  {
+    "id": 356,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is the candida retested after treatment?', 'question_2': 'How soon should one get tested for Candida after completing treatment?', 'label': 1}"
+  },
+  {
+    "id": 357,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is the candida retested after treatment?', 'question_2': 'Is the Chlamydia retested after treatment?', 'label': 0}"
+  },
+  {
+    "id": 358,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is there a difference between inositol pills and powder?', 'question_2': 'Could you explain to me the use of Inositol?', 'label': 0}"
+  },
+  {
+    "id": 359,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is there a difference between inositol pills and powder?', 'question_2': 'Does it make a difference if I take Inositol in pill or powder form?', 'label': 1}"
+  },
+  {
+    "id": 360,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is there a specific time for teens to sleep?', 'question_2': 'Does the sleep pattern of a teen resemble that of an adult?', 'label': 0}"
+  },
+  {
+    "id": 361,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is there a specific time for teens to sleep?', 'question_2': 'Should teens go to bed at a certain time and sleep for a certain number of hours?', 'label': 1}"
+  },
+  {
+    "id": 362,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is too high a dose of birth control dangerous?', 'question_2': 'Is taking BC pills and emergency contraceptives together dangerous?', 'label': 0}"
+  },
+  {
+    "id": 363,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is too high a dose of birth control dangerous?', 'question_2': 'Is there any dose of birth control that can be considered dangerous?', 'label': 1}"
+  },
+  {
+    "id": 364,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I stopped using accutane/isotroin in november. Is it safe to have a baby now?', 'question_2': 'Can Accutane/isotroin cause fetal abnormalities?', 'label': 0}"
+  },
+  {
+    "id": 365,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I stopped using accutane/isotroin in november. Is it safe to have a baby now?', 'question_2': 'How long should one abstain for conception when on accutane/isotoin?', 'label': 1}"
+  },
+  {
+    "id": 366,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is uristat (phenazopyridine) a good treatment for a potential uti?', 'question_2': 'Does Uristat help prevent a UTI if it is suspected?', 'label': 1}"
+  },
+  {
+    "id": 367,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Is uristat (phenazopyridine) a good treatment for a potential uti?', 'question_2': 'What are the management options available for a UTI?', 'label': 0}"
+  },
+  {
+    "id": 368,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'It is true that we should not drink pills or vit. w/ a cool water?', 'question_2': 'Can you advise me some good multivitamins for a healthier body?', 'label': 0}"
+  },
+  {
+    "id": 369,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'It is true that we should not drink pills or vit. w/ a cool water?', 'question_2': 'Does taking pills with cool water make them ineffective?', 'label': 1}"
+  },
+  {
+    "id": 370,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I used an over the counter corn pad on my toe which had a sensitive callus and now it has gotten much worse and swollen. How can I heal my skin?', 'question_2': 'Can an OTC cotton corn pad actually worsen the callus or is it safe to use?', 'label': 1}"
+  },
+  {
+    "id": 371,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I used an over the counter corn pad on my toe which had a sensitive callus and now it has gotten much worse and swollen. How can I heal my skin?', 'question_2': 'I have a long standing corn on my toe. Is surgery my only option?', 'label': 0}"
+  },
+  {
+    "id": 372,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I've got a bench with a barbell, dumbbells, pull up bar, and a treadmill, what are some workouts i could do to gain muscle?\", 'question_2': 'Could you give me some tips for muscle gain while at the gym? Any specific exercises?', 'label': 1}"
+  },
+  {
+    "id": 373,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I've got a bench with a barbell, dumbbells, pull up bar, and a treadmill, what are some workouts i could do to gain muscle?\", 'question_2': 'What foods can help us build our muscle mass while keeping the fat down?', 'label': 0}"
+  },
+  {
+    "id": 374,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I've had a cold for 1week. I just stopped antibiotics. Coughing up grey mucus sometimes. Dr isn't concerned. Should l take 2nd lot of antibiotics?\", 'question_2': 'How is Strep throat diagnosed? Do I need to see a doctor for it?', 'label': 0}"
+  },
+  {
+    "id": 375,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I've had a cold for 1week. I just stopped antibiotics. Coughing up grey mucus sometimes. Dr isn't concerned. Should l take 2nd lot of antibiotics?\", 'question_2': \"I've been taking antibiotics for my cold for almost a week now, but I still am coughing up some phlegm with grey mucous membranes. Should I continue with the antibiotics? \", 'label': 1}"
+  },
+  {
+    "id": 376,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I've never had hormonal acne until I started tilia fe b.C 4months ago. It's supposed to treat acne. Should I give it time or switch b.Cs?\", 'question_2': 'Can Telia Fe birth control pills cause or worsen acne?', 'label': 1}"
+  },
+  {
+    "id": 377,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I've never had hormonal acne until I started tilia fe b.C 4months ago. It's supposed to treat acne. Should I give it time or switch b.Cs?\", 'question_2': 'Can you share some home remedies for treating acne?', 'label': 0}"
+  },
+  {
+    "id": 378,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I was diagnosed w/ Chlamydia on 9/29/2015. Treated the same day. Tested on 11/16/2015, came back positive. I haven't had sex since the 1st test. How?\", 'question_2': 'Can you still get Chlmydia after completing treatment, even if you abstain from sex?', 'label': 1}"
+  },
+  {
+    "id": 379,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I was diagnosed w/ Chlamydia on 9/29/2015. Treated the same day. Tested on 11/16/2015, came back positive. I haven't had sex since the 1st test. How?\", 'question_2': 'What is the treatment for recurrent Chlamydial infections?', 'label': 0}"
+  },
+  {
+    "id": 380,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I was prescribed Tripsin+Chymotripsin for tooth treatment tds for 3days. Can I continue these combination for a long period?', 'question_2': 'Is it dangerous to take Tripsin+Chymotripsin for a longer duration?', 'label': 1}"
+  },
+  {
+    "id": 381,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I was prescribed Tripsin+Chymotripsin for tooth treatment tds for 3days. Can I continue these combination for a long period?', 'question_2': 'What is the mechanism of action of Tripsin+Chymotripsin combination in dental healing?', 'label': 0}"
+  },
+  {
+    "id": 382,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I was taking amoxicillin for tooth problem. On the second day I started having full bladder with difficulty to urinate and clear discharge symptoms.?', 'question_2': 'Can amoxcillin cause difficulty in urinating?', 'label': 1}"
+  },
+  {
+    "id": 383,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'I was taking amoxicillin for tooth problem. On the second day I started having full bladder with difficulty to urinate and clear discharge symptoms.?', 'question_2': 'Is amoxicillin the drug of choice in UTI?', 'label': 0}"
+  },
+  {
+    "id": 384,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I was zip lining and at the end of the zip line was a block of about 50 pounds. I was going at about 30 mph and slammed my heel in it. Now it's purple and swollen. What should I do?\", 'question_2': 'Is heel fracture very common, how does one get it and what are the treatmnet options available?', 'label': 0}"
+  },
+  {
+    "id": 385,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"I was zip lining and at the end of the zip line was a block of about 50 pounds. I was going at about 30 mph and slammed my heel in it. Now it's purple and swollen. What should I do?\", 'question_2': 'I think I may have broken my heel! I slammed into a big rock at the end of my zip line and hurt myself. Now what?', 'label': 1}"
+  },
+  {
+    "id": 386,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Just looked in right side of nose. very red and swollen. Hurts to sniff or touch outside of nose. Its big like a polyp. Have clear discharge. Whatisit?', 'question_2': 'I seemed to have developed a polyp like thing in my nose, its red, swollen and painful. Why would this happen?', 'label': 1}"
+  },
+  {
+    "id": 387,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Just looked in right side of nose. very red and swollen. Hurts to sniff or touch outside of nose. Its big like a polyp. Have clear discharge. Whatisit?', 'question_2': 'My nose seems to be a bit crooked, is it possible to correct it?', 'label': 0}"
+  },
+  {
+    "id": 388,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Just saw marble size black lump in bm. Thought possibly just food so poked at it w/latex glove. Def not food, it's poo. Red blood lately too. Already did ibd workup (neg). Temp 99.5 for a month. Er?\", 'question_2': 'I have a hemorrhoid and frequently get blood in stools, how can I keep it in check?', 'label': 0}"
+  },
+  {
+    "id": 389,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Just saw marble size black lump in bm. Thought possibly just food so poked at it w/latex glove. Def not food, it's poo. Red blood lately too. Already did ibd workup (neg). Temp 99.5 for a month. Er?\", 'question_2': \"I've been noticing some blood in stools for a few weeks now, have already been evaluated for IBD which came back negative. And just now saw a marble sized black lump in the toilet. Have had a slight fever too since a month now.. What's happening? Is this something serious?\", 'label': 1}"
+  },
+  {
+    "id": 390,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'L/4, l/5 laminect foot pain 1year later, foot doc say normal, neurologist say s/1 caus, ortho surgeon say MRI good, neurosur say nerv itself Whoright?', 'question_2': \"I have been having L 4-5, foot pain for a year now. Some doctors are saying its noithing, others are saying it's nerve related. What do you think?\", 'label': 1}"
+  },
+  {
+    "id": 391,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'L/4, l/5 laminect foot pain 1year later, foot doc say normal, neurologist say s/1 caus, ortho surgeon say MRI good, neurosur say nerv itself Whoright?', 'question_2': 'What are the symptoms of damage to the L 4-5 vertebra?', 'label': 0}"
+  },
+  {
+    "id": 392,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Lately when i get frightened or startled, i feel the blood pump down my legs and then my toes start to really hurt. It aches for a long time. What is?', 'question_2': \"I have been having this numbenss and pain in my toes for a few days now, what's going on?\", 'label': 0}"
+  },
+  {
+    "id": 393,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Lately when i get frightened or startled, i feel the blood pump down my legs and then my toes start to really hurt. It aches for a long time. What is?', 'question_2': \"I've been having these weird symptoms recently. Every time something bad happens and I am scared or frightened, it's like all my blood drains to my feet and my toes start hurting real bad! What's happening?\", 'label': 1}"
+  },
+  {
+    "id": 394,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Legs are always cold even when I am sweating badly and feet and toes go numb. Why?', 'question_2': \"My feet always keep going numb and are unusually cold most of the times. What's going on?\", 'label': 1}"
+  },
+  {
+    "id": 395,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Legs are always cold even when I am sweating badly and feet and toes go numb. Why?', 'question_2': 'My feet are numb, could it be a blood clot?', 'label': 0}"
+  },
+  {
+    "id": 396,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"My 6mo old niece has a pink round spot on each thigh in the same place. My sister is worried it's ring worm. It doesn't bother the baby any. Thoughts?\", 'question_2': 'How long do most birthmarks stay for in infants?', 'label': 0}"
+  },
+  {
+    "id": 397,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"My 6mo old niece has a pink round spot on each thigh in the same place. My sister is worried it's ring worm. It doesn't bother the baby any. Thoughts?\", 'question_2': 'What can be the possible diagnosis for a pink round spot on both thighs in the same place in a 6 m/o? Could it be ring worm?', 'label': 1}"
+  },
+  {
+    "id": 398,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"My 7 yr postive again for strep and I'm leaning towards pandas. I was prescribed clindamycin 75 mg/5ml. Is this the right antibiotic? He did augm b4.\", 'question_2': 'Is Clindamycin an effective way to manage Strep in a 7 y/o?', 'label': 1}"
+  },
+  {
+    "id": 399,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"My 7 yr postive again for strep and I'm leaning towards pandas. I was prescribed clindamycin 75 mg/5ml. Is this the right antibiotic? He did augm b4.\", 'question_2': 'What are the signs of Strep infection in a 7 y/o?', 'label': 0}"
+  },
+  {
+    "id": 400,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"My bf fingrd me possibly sperm on his hands. His fingr was dry and all he did was wipe his penis wi/ a ppr twl. We don't think any got on his handspreg?\", 'question_2': 'Can you get pregnant with oral sex?', 'label': 0}"
+  },
+  {
+    "id": 401,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"My bf fingrd me possibly sperm on his hands. His fingr was dry and all he did was wipe his penis wi/ a ppr twl. We don't think any got on his handspreg?\", 'question_2': 'My BF fingered me, and I think his hands might have had some dried sperm, could I be pregnant?', 'label': 1}"
+  },
+  {
+    "id": 402,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My complete blood picture results note is rbcs show hypochromia, microcytosis and anisocytosis should I see a doctor or not?', 'question_2': 'How does iron deficiency anemia present in a blood picture?', 'label': 0}"
+  },
+  {
+    "id": 403,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My complete blood picture results note is rbcs show hypochromia, microcytosis and anisocytosis should I see a doctor or not?', 'question_2': 'What does it mean when a blood picture results is rbcs show hypochromia, microcytosis and anisocytosis', 'label': 1}"
+  },
+  {
+    "id": 404,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"My father has cvid and parkinson's. Are there any tests that could show the likelihood of my potential children developing these same problems?\", 'question_2': \"Is Cvid and Parkinson's genetically transmitted?\", 'label': 1}"
+  },
+  {
+    "id": 405,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"My father has cvid and parkinson's. Are there any tests that could show the likelihood of my potential children developing these same problems?\", 'question_2': 'What are the management options available for cvid and Parkinsons ', 'label': 0}"
+  },
+  {
+    "id": 406,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"My friend thinks she's fat but she's really not and she sticks toolow calories and if she eats something bad she burns the calories of by excercising?\", 'question_2': \"My friend has started obsessing over her belly fat! She doesn't eat well, how can I help her?\", 'label': 1}"
+  },
+  {
+    "id": 407,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"My friend thinks she's fat but she's really not and she sticks toolow calories and if she eats something bad she burns the calories of by excercising?\", 'question_2': 'What the ideal body weight for a 5\\'4\" female?', 'label': 0}"
+  },
+  {
+    "id": 408,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My girlfriend has aids and we had unprotected sex because she said that the birth control protected me, true?', 'question_2': 'Can birth control pills protect against AIDS?', 'label': 1}"
+  },
+  {
+    "id": 409,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My girlfriend has aids and we had unprotected sex because she said that the birth control protected me, true?', 'question_2': 'My GF has AIDS, do I need to be on prophylaxis?', 'label': 0}"
+  },
+  {
+    "id": 410,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My girlfriend woke up with a bruise on the end of her chin this morning. She never had it when she went to bed and never bumped it. What can it be?', 'question_2': 'How long does a bruise on the chin, usually take to heal completely?', 'label': 0}"
+  },
+  {
+    "id": 411,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My girlfriend woke up with a bruise on the end of her chin this morning. She never had it when she went to bed and never bumped it. What can it be?', 'question_2': 'What can be the cause for a sudden bruise on chin with no history of any injury?', 'label': 1}"
+  },
+  {
+    "id": 412,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My mums warfarin INR level has been fluctuating at an alarming level lately for no apparent reason?', 'question_2': 'What all tests should be done to estimate the correct dosage of Warfarin?', 'label': 0}"
+  },
+  {
+    "id": 413,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My mums warfarin INR level has been fluctuating at an alarming level lately for no apparent reason?', 'question_2': 'Why do Warfarin INR levels fluctuate?', 'label': 1}"
+  },
+  {
+    "id": 414,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My pain medication is making me sleepy and groggy, but I have to work. What else can I take?', 'question_2': 'How can one manage pain without having to depend on pain meds?', 'label': 0}"
+  },
+  {
+    "id": 415,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My pain medication is making me sleepy and groggy, but I have to work. What else can I take?', 'question_2': 'Is there any non sedative pain medication out there?', 'label': 1}"
+  },
+  {
+    "id": 416,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My period was black and sticky but is not smelling although have been having irregular menses for two years now?', 'question_2': 'I have irreglar periods. Can I still get pregnant?', 'label': 0}"
+  },
+  {
+    "id": 417,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My period was black and sticky but is not smelling although have been having irregular menses for two years now?', 'question_2': 'What does a brown to black vaginal discharge mean? Could it be a period?', 'label': 1}"
+  },
+  {
+    "id": 418,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My recent blood test INR 1.12 APTT ratio 1.16 Beta-2 Microglobulin 1.50mg/L are they ok?', 'question_2': \"I recently got tests for INR 1.12 APTT ratio 1.16 Beta-2 Microglobulin 1.50mg/L, are these levels normal or should I be worried? I'm just 18, please help me. I am scared. \", 'label': 1}"
+  },
+  {
+    "id": 419,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My recent blood test INR 1.12 APTT ratio 1.16 Beta-2 Microglobulin 1.50mg/L are they ok?', 'question_2': 'What all tests are needed if one suspects a clotting disorder? Would some simple lab tests be able to tell?', 'label': 0}"
+  },
+  {
+    "id": 420,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My son has a hemorrhoid and he is getting thin stool and slight diarrhea is that from the hemorrhoid?', 'question_2': 'Is surgery the only treatment option for a hemorrhoid?', 'label': 0}"
+  },
+  {
+    "id": 421,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My son has a hemorrhoid and he is getting thin stool and slight diarrhea is that from the hemorrhoid?', 'question_2': 'What symptoms can a hemorrhoid cause?', 'label': 1}"
+  },
+  {
+    "id": 422,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"My son's adult front tooth is very pointy.  Why is that?\", 'question_2': 'Could there be a special reason why the adult tooth that my son has is so pointy?', 'label': 1}"
+  },
+  {
+    "id": 423,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"My son's adult front tooth is very pointy.  Why is that?\", 'question_2': \"Does a pointy tooth need to be reduced at the dentist's clinic or one can let it be?\", 'label': 0}"
+  },
+  {
+    "id": 424,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My toenails are a yellow tone and has turned into a bump on my nail I was wondering what I could do. I think it may be a fungal nail possibly. ?', 'question_2': 'If I have a fungal nail infection, will they remove my nail?', 'label': 0}"
+  },
+  {
+    "id": 425,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'My toenails are a yellow tone and has turned into a bump on my nail I was wondering what I could do. I think it may be a fungal nail possibly. ?', 'question_2': 'What are the symptoms of a fungal nail infection?', 'label': 1}"
+  },
+  {
+    "id": 426,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Painful scar tissue left under atypical mole removal spot on calf. Sharp, deep pain. Dermatologist recommended plastic surgeon. What will happen?', 'question_2': 'I have an atypical mole on my calf. Could it be cancerous?', 'label': 0}"
+  },
+  {
+    "id": 427,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Painful scar tissue left under atypical mole removal spot on calf. Sharp, deep pain. Dermatologist recommended plastic surgeon. What will happen?', 'question_2': \"I recently got an atypical mole removed from my calf, now there is a scar which hurts real bad and I've been advised to see a plastic surgeon. What should I expect at the appointment?\", 'label': 1}"
+  },
+  {
+    "id": 428,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Panic attack after smoking weed. Is this normal?', 'question_2': 'I am having a lot of palpitations and some chest pain and I just smoked weed, is this a panic attack? ', 'label': 1}"
+  },
+  {
+    "id": 429,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Panic attack after smoking weed. Is this normal?', 'question_2': 'I am having a lot of palpitations and some chest pain, is this just a panic attack or a heart attack?', 'label': 0}"
+  },
+  {
+    "id": 430,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Please explain what it means to have a \"prominent nose\"?', 'question_2': \"I don't really like the shape of my nose. Do you think I should wait or get surgery done ASAP?\", 'label': 0}"
+  },
+  {
+    "id": 431,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Please explain what it means to have a \"prominent nose\"?', 'question_2': 'Someone said I have a prominent nose, what could it mean?', 'label': 1}"
+  },
+  {
+    "id": 432,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Please help! What is the survival rate of malignant meningioma?', 'question_2': 'Is malignant meningioma curable?', 'label': 0}"
+  },
+  {
+    "id": 433,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Please help! What is the survival rate of malignant meningioma?', 'question_2': 'What is the prognosis for a patient of malignant meningioma?', 'label': 1}"
+  },
+  {
+    "id": 434,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Please provide advice on discontinuing hctz (hydrochlorothiazide) after developing petechiae on my arms. I have been taking hctz (hydrochlorothiazide) for 3 months and this just started.', 'question_2': 'Is hydrochlorthiazide safe for the elderly?', 'label': 0}"
+  },
+  {
+    "id": 435,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Please provide advice on discontinuing hctz (hydrochlorothiazide) after developing petechiae on my arms. I have been taking hctz (hydrochlorothiazide) for 3 months and this just started.', 'question_2': \"I've been taking hydrochlorthiazide for almost 3 months now and recently noticed some petechiae on my arms. Could it be related to the medication?\", 'label': 1}"
+  },
+  {
+    "id": 436,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Question on a discharge--slimey and midcycle?', 'question_2': \"I have been having some midcycle bleed, it's almost been 10 days since my period got over. What could it mean?\", 'label': 0}"
+  },
+  {
+    "id": 437,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Question on a discharge--slimey and midcycle?', 'question_2': 'What does slimy, mid cycle whitish discharge indicate?', 'label': 1}"
+  },
+  {
+    "id": 438,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Quick question about ketone test strips. If they are kind of pinkish before I use them are they bad?', 'question_2': 'How can I tests for ketones in my urine?', 'label': 0}"
+  },
+  {
+    "id": 439,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Quick question about ketone test strips. If they are kind of pinkish before I use them are they bad?', 'question_2': \"Should I be using ketone strips that have turned pinkish even before I've used them?\", 'label': 1}"
+  },
+  {
+    "id": 440,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Recently had bacterial vaginosis and a yeast infection. Still think I have bv- treated with metronidazole + fluconazole, discharge white. Thoughts?', 'question_2': 'Can BV and yeast infections persist even after proper treatment? I still think I have some symptoms.', 'label': 1}"
+  },
+  {
+    "id": 441,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Recently had bacterial vaginosis and a yeast infection. Still think I have bv- treated with metronidazole + fluconazole, discharge white. Thoughts?', 'question_2': 'Why do I keep getting recurrent yeast infections?', 'label': 0}"
+  },
+  {
+    "id": 442,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Rectal bleeding after fissure op. Surgon found 1 big hemorrhoid and some small. Banding done for big one. Foul smell & bleeding persistant. What is it?', 'question_2': 'Are rectal fissures and hemorrhoids one and the same thing?', 'label': 0}"
+  },
+  {
+    "id": 443,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Rectal bleeding after fissure op. Surgon found 1 big hemorrhoid and some small. Banding done for big one. Foul smell & bleeding persistant. What is it?', 'question_2': \"I've had some persistent foul smell and bleeding post banding for hemorrhoids. What do you think could be causing it?\", 'label': 1}"
+  },
+  {
+    "id": 444,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'School paper: how does a disciplinary and or criminal record affect the ability to get into professional school/medical school?', 'question_2': 'Okay, so I need this info for my school paper. Does a disciplinary and or criminal record prohibit you from getting into professional school/medical school?', 'label': 1}"
+  },
+  {
+    "id": 445,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'School paper: how does a disciplinary and or criminal record affect the ability to get into professional school/medical school?', 'question_2': 'Will you be able to guide me as to which is the best medical school in the country? I am thinking of applying. ', 'label': 0}"
+  },
+  {
+    "id": 446,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Skin sticking out under my tongue. Is this normal?', 'question_2': \"I've noticed weird looking skin sticking out under my tongue, is it something or I just happened to notice it today?\", 'label': 1}"
+  },
+  {
+    "id": 447,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Skin sticking out under my tongue. Is this normal?', 'question_2': 'What can cause a bluish bump under the tongue?', 'label': 0}"
+  },
+  {
+    "id": 448,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'So can two women have a child of their own?', 'question_2': 'How does conception actually occur?', 'label': 0}"
+  },
+  {
+    "id": 449,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'So can two women have a child of their own?', 'question_2': 'Is it possible for two gay women, to conceive on their own?', 'label': 1}"
+  },
+  {
+    "id": 450,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"So, I have this itchy dark brown mole on my hip, it's sort of red around the edges, I have no idea what's causing it. Any ideas?\", 'question_2': 'How do we know a mole is cancerous or benign?', 'label': 0}"
+  },
+  {
+    "id": 451,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"So, I have this itchy dark brown mole on my hip, it's sort of red around the edges, I have no idea what's causing it. Any ideas?\", 'question_2': 'What can be the reason for an itchy, dark, brown mole on the hip with surrounding erythema? ', 'label': 1}"
+  },
+  {
+    "id": 452,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Stubbed left pinkie toe a few hours ago. Quite painful. Now its swollen and there's a lump on the right side of the toe and it hurts. Fractured?\", 'question_2': 'How long does a toe fracture take to heal?', 'label': 0}"
+  },
+  {
+    "id": 453,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': \"Stubbed left pinkie toe a few hours ago. Quite painful. Now its swollen and there's a lump on the right side of the toe and it hurts. Fractured?\", 'question_2': \"I accidentally bumped my toe into the bed yesterday and it's all swollen and painful today, could it be a fracture?\", 'label': 1}"
+  },
+  {
+    "id": 454,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Suggest me ways for late discharge during intercourse male age 42 yrs?', 'question_2': 'I think I have ED. Can you help me?', 'label': 0}"
+  },
+  {
+    "id": 455,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Suggest me ways for late discharge during intercourse male age 42 yrs?', 'question_2': 'Why do I have late discharge when doing sex with my wife?', 'label': 1}"
+  },
+  {
+    "id": 456,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Supposing that cancer has spread from an origin, is that secondary cancer treated differently?', 'question_2': 'How is the secondary spread of cancer diagnosed? ', 'label': 0}"
+  },
+  {
+    "id": 457,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Supposing that cancer has spread from an origin, is that secondary cancer treated differently?', 'question_2': 'Is the treatment for a secondarily spread cancer same as the primary?', 'label': 1}"
+  },
+  {
+    "id": 458,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'The cause of my first pregnancy miscarriage seemed to b a bleed sac above my baby at 6 1/2 weeks. Is there anything I can do to prevent this next time.', 'question_2': 'How can I prevent having a miscarriage due to bleeding above the baby at 6 and a half weeks, like it happened last time I was pregnant?', 'label': 1}"
+  },
+  {
+    "id": 459,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'The cause of my first pregnancy miscarriage seemed to b a bleed sac above my baby at 6 1/2 weeks. Is there anything I can do to prevent this next time.', 'question_2': 'If a woman had a miscarriage in a previous pregnancy, will she have one again the second time around?', 'label': 0}"
+  },
+  {
+    "id": 460,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Ways to get bilirubin down like blue lights,  etc?', 'question_2': 'I suspect my daughter has jaundice, how can we bring down her bilirubin levels?', 'label': 1}"
+  },
+  {
+    "id": 461,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Ways to get bilirubin down like blue lights,  etc?', 'question_2': 'What causes inceased bilirubin levels in newborns?', 'label': 0}"
+  },
+  {
+    "id": 462,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Weeping blisters ontop of foot,red toes...looks terrible.what to do??', 'question_2': \"Can you please help me with some measures that I can try at home for these weeping blisters on my foot that I've had since a week.\", 'label': 1}"
+  },
+  {
+    "id": 463,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'Weeping blisters ontop of foot,red toes...looks terrible.what to do??', 'question_2': \"I think I have a weeping blister on toe, how do I know if it's a simple shoe bite or an infection?\", 'label': 0}"
+  },
+  {
+    "id": 464,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What amount of niacin flush should I take to clean my system free of thc?', 'question_2': 'Can a niacin flush help clean the body of any residual THC', 'label': 1}"
+  },
+  {
+    "id": 465,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What amount of niacin flush should I take to clean my system free of thc?', 'question_2': 'For how long can THC be detected in the blood?', 'label': 0}"
+  },
+  {
+    "id": 466,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What are my chances of getting pregnant if my boyfriend pulled out. But then inserted his fingers and penis back in my vagina  with sperm ...', 'question_2': \"If a man's fingers or his penis has semen stuck to it and he inserts the same in the vagina, can a girl get pregnant?\", 'label': 1}"
+  },
+  {
+    "id": 467,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What are my chances of getting pregnant if my boyfriend pulled out. But then inserted his fingers and penis back in my vagina  with sperm ...', 'question_2': 'My bf ejaculated on my belly, will I get pregnant?', 'label': 0}"
+  },
+  {
+    "id": 468,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What are some non-medical things I can do help my asthma?', 'question_2': 'Any home remedies for asthma?', 'label': 1}"
+  },
+  {
+    "id": 469,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What are some non-medical things I can do help my asthma?', 'question_2': 'Is Asthma treatable for good or will I have it for life?', 'label': 0}"
+  },
+  {
+    "id": 470,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What are the chances of survival following a stomach cancer diagnosis?', 'question_2': 'What are the treatment options available for stomach cancer?', 'label': 0}"
+  },
+  {
+    "id": 471,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What are the chances of survival following a stomach cancer diagnosis?', 'question_2': 'What is the 5-year prognosis with stomach cancer?', 'label': 1}"
+  },
+  {
+    "id": 472,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What are the five most common emergency surgeries in american teen girls?', 'question_2': 'I am an average American teen, have been vomiting with fever and severe abdominal pain since last night, my mom said it could be my appendix. Will I need an emergency surgery?', 'label': 0}"
+  },
+  {
+    "id": 473,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What are the five most common emergency surgeries in american teen girls?', 'question_2': \"You might think I'm a bit paranoid but could you please help me with the five most common emergency surgeries in american teen girls?\", 'label': 1}"
+  },
+  {
+    "id": 474,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What are those tiny white bumps on the tip of my tongue? Can I spread it to my infant?', 'question_2': 'I saw some white bumps on my tongue this morning! Will i transfer it to my baby when I kiss her?', 'label': 1}"
+  },
+  {
+    "id": 475,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What are those tiny white bumps on the tip of my tongue? Can I spread it to my infant?', 'question_2': 'What can cause red bumps on the tongue? They are painful too ', 'label': 0}"
+  },
+  {
+    "id": 476,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What blood sugar level is considered normal for people with type 2 diabetes?', 'question_2': 'I have type 2 diabetes and my fasting sugar levels usually stay around 100, is that normal? ', 'label': 1}"
+  },
+  {
+    "id": 477,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What blood sugar level is considered normal for people with type 2 diabetes?', 'question_2': 'I just had a blood sugar value of 136, does that mean I have diabetes?', 'label': 0}"
+  },
+  {
+    "id": 478,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What can cause neck vessels to become engorged and distended episodically that improves greatly with daily replacement doses (20mg) of hydrocortisone?', 'question_2': 'Can a high blood pressure make the neck veins appear distended? And do steroids worsen an uncontrolled blood pressure?', 'label': 0}"
+  },
+  {
+    "id": 479,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What can cause neck vessels to become engorged and distended episodically that improves greatly with daily replacement doses (20mg) of hydrocortisone?', 'question_2': 'What in your opinion could be the possible cause for episodic engorgement and distention of neck vessels? And why does it get better with daily replacement doses (20mg) of hydrocortisone?', 'label': 1}"
+  },
+  {
+    "id": 480,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What can I do about low back pain and stiffness during and after bending over?', 'question_2': 'Can you help me with some measures for lower back pain and stiffness, more so on bending?', 'label': 1}"
+  },
+  {
+    "id": 481,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What can I do about low back pain and stiffness during and after bending over?', 'question_2': 'I have some early morning stiffness when I get up, why would that be happening?', 'label': 0}"
+  },
+  {
+    "id": 482,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What can I do to increase my chances of getting pregnant? I also did medical abortion 5 months ago. I use the ovulation kit and no results. Plz help', 'question_2': 'How soon after a medical abortion can one conceive again?', 'label': 0}"
+  },
+  {
+    "id": 483,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What can I do to increase my chances of getting pregnant? I also did medical abortion 5 months ago. I use the ovulation kit and no results. Plz help', 'question_2': \"I've been tracking my ovulation since my medical abortion a few months back, I want to conceive again, what do you suggest I do?\", 'label': 1}"
+  },
+  {
+    "id": 484,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What causes hungry one hour after meals with upper abdominal pain and burning sensation?', 'question_2': 'Every time after I eat a meal, I get this burning sensation and pain in my upper abdomen and feel hungry again! What could it be?', 'label': 1}"
+  },
+  {
+    "id": 485,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What causes hungry one hour after meals with upper abdominal pain and burning sensation?', 'question_2': \"What are the sympyoms of a peptic ulcer? What can I do for it, at home? I don't have much money, can't see a doctor :(\", 'label': 0}"
+  },
+  {
+    "id": 486,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What causes these blister things under your tongue?', 'question_2': 'I have these blisters under my tongue since a few weeks now. What could be causing them?', 'label': 1}"
+  },
+  {
+    "id": 487,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What causes these blister things under your tongue?', 'question_2': 'I have these small bumps on my tongue, what are they? Developed after I accidentally drank very hot soup', 'label': 0}"
+  },
+  {
+    "id": 488,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What could I do to make my breats bigger naturally?', 'question_2': 'How can I have natuarally bi breasts? Are there some exercises or foods for the same?', 'label': 1}"
+  },
+  {
+    "id": 489,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What could I do to make my breats bigger naturally?', 'question_2': 'What are the dangers of getting breast implants for bigger breasts?', 'label': 0}"
+  },
+  {
+    "id": 490,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What does a medical physicist do during cancer treatment?', 'question_2': 'Do different types of cancers have different treatment modalities? ', 'label': 0}"
+  },
+  {
+    "id": 491,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What does a medical physicist do during cancer treatment?', 'question_2': 'What is the role of a medical physicist in the treatment of cancer?', 'label': 1}"
+  },
+  {
+    "id": 492,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What does having an f2 bone cyst on my spine mean?', 'question_2': 'Is F2 bone cyst on the spine dangerous? ', 'label': 1}"
+  },
+  {
+    "id": 493,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What does having an f2 bone cyst on my spine mean?', 'question_2': 'Is surgery the only option for a f2 bone cyst on the spine?', 'label': 0}"
+  },
+  {
+    "id": 494,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What exactly is the fastest way to burn off belly fat?', 'question_2': 'Are diet pills to lose weight/belly fat dangerous?', 'label': 0}"
+  },
+  {
+    "id": 495,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What exactly is the fastest way to burn off belly fat?', 'question_2': 'How can I get rid of this belly fat, real soon?', 'label': 1}"
+  },
+  {
+    "id": 496,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What happens at fetal heart ultrasound?', 'question_2': 'Can you walk me through the process of a fetal heart ultrasound?', 'label': 1}"
+  },
+  {
+    "id": 497,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What happens at fetal heart ultrasound?', 'question_2': \"What's the best time to do a fetal heart ultrasound?\", 'label': 0}"
+  },
+  {
+    "id": 498,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What happens to a person at the end that has pancreatic cancer?', 'question_2': 'What is the prognosis of a pancreatic cancer?', 'label': 1}"
+  },
+  {
+    "id": 499,
+    "title": ".",
+    "abstract": "",
+    "content": "{'dr_id': 2, 'question_1': 'What happens to a person at the end that has pancreatic cancer?', 'question_2': \"What is the treatment modality that's best suited for pancreatic cancer?\", 'label': 0}"
+  }
+]

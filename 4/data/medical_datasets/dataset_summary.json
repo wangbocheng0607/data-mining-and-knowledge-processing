@@ -1,0 +1,10 @@
+{
+  "dataset_name": "local_chinese_medical_data",
+  "description": "本地创建的中文医疗数据集",
+  "source": "Local",
+  "total_samples": 10,
+  "splits": {
+    "local": 10
+  },
+  "download_date": "2026-01-04"
+}
